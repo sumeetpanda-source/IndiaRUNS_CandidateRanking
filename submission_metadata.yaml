@@ -1,0 +1,53 @@
+team_name: "REPLACE_WITH_REGISTERED_TEAM_NAME"
+
+primary_contact:
+  name: "REPLACE_WITH_PRIMARY_CONTACT_NAME"
+  email: "REPLACE_WITH_PRIMARY_CONTACT_EMAIL"
+  phone: "REPLACE_WITH_PRIMARY_CONTACT_PHONE"
+
+team_members:
+  - name: "REPLACE_WITH_TEAM_MEMBER_NAME"
+    email: "REPLACE_WITH_TEAM_MEMBER_EMAIL"
+    role: "ML / Data Engineering"
+
+github_repo: "https://github.com/REPLACE_WITH_USERNAME/REPLACE_WITH_REPOSITORY"
+sandbox_link: "REPLACE_WITH_HOSTED_SANDBOX_OR_DOCKER_LINK"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv --db ./data/candidates.db"
+
+compute:
+  platform: "Local HP EliteBook, Windows"
+  cpu_cores: 8
+  ram_gb: "REPLACE_WITH_RAM_GB"
+  python_version: "3.10.0"
+  os: "Windows 10/11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "OpenAI Codex"
+
+ai_usage_summary: |
+  OpenAI Codex was used for architecture discussion, implementation, testing,
+  code review, and documentation. Candidate ranking runs entirely offline using
+  deterministic local Python code; no candidate data was sent to a hosted LLM.
+
+methodology_summary: |
+  Evidence-first hybrid ranker for Redrob's Senior AI Engineer role. Career
+  descriptions are scored for production embeddings, vector/hybrid retrieval,
+  ranking, rigorous evaluation, recent Python coding, and product ownership.
+  Self-declared skills receive bounded trust from proficiency, duration,
+  endorsements, and assessment scores, so keyword stuffing cannot outrank
+  shipped work. Redrob activity, response, notice, interview, and location
+  signals modify close technical matches. SQLite provides a lossless local
+  streaming store; anomaly checks down-rank impossible profiles. The CPU-only,
+  offline ranker processes 100K candidates in about 102 seconds from cache.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

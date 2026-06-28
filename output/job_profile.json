@@ -1,0 +1,36 @@
+{
+  "title": "Senior Machine Learning Engineer",
+  "required_skills": [
+    "aws",
+    "docker",
+    "machine_learning",
+    "nlp",
+    "python",
+    "rest_api"
+  ],
+  "preferred_skills": [
+    "communication",
+    "kubernetes",
+    "leadership",
+    "llm",
+    "pytorch"
+  ],
+  "capabilities": [
+    "api_delivery",
+    "cross_functional",
+    "model_evaluation",
+    "model_monitoring",
+    "production_delivery",
+    "technical_leadership"
+  ],
+  "domains": [],
+  "minimum_years": 5.0,
+  "degree_required": false,
+  "degree_preferred": true,
+  "work_mode": null,
+  "work_authorization_required": false,
+  "responsibilities": [
+    "We need a Senior Machine Learning Engineer to build and operate production NLP systems.",
+    "The engineer will partner with product teams, design evaluation frameworks, deploy reliable APIs, and monitor model quality."
+  ]
+}

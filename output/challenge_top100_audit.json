@@ -1,0 +1,7142 @@
+[
+  {
+    "candidate_id": "CAND_0064326",
+    "score": 0.92688759,
+    "fit_score": 0.9508,
+    "readiness_score": 0.847033,
+    "credibility_score": 0.742347,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.602501,
+      "open_to_work": 1.0,
+      "response_rate": 0.94,
+      "response_speed": 0.893597,
+      "notice_period": 0.67032,
+      "interview_completion": 0.9,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.693,
+      "github_or_external": 0.614,
+      "profile_completeness": 0.541,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        3
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Milvus",
+      "Weaviate",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 1,
+    "reasoning": "Current Search Engineer with 7.6 years; at Freshworks as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 45-day notice, 94% recruiter response rate, active 38 days ago."
+  },
+  {
+    "candidate_id": "CAND_0081846",
+    "score": 0.92518295,
+    "fit_score": 0.958,
+    "readiness_score": 0.775238,
+    "credibility_score": 0.77684,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.473944,
+      "open_to_work": 1.0,
+      "response_rate": 0.73,
+      "response_speed": 0.715338,
+      "notice_period": 0.818731,
+      "interview_completion": 0.94,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.651333,
+      "github_or_external": 0.337,
+      "profile_completeness": 0.957,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "Elasticsearch",
+      "Vector Search",
+      "Qdrant",
+      "Information Retrieval",
+      "Learning to Rank",
+      "Recommendation Systems",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 2,
+    "reasoning": "Current Lead AI Engineer with 6.7 years; at Razorpay as Lead AI Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 30-day notice, 73% recruiter response rate, active 56 days ago."
+  },
+  {
+    "candidate_id": "CAND_0079387",
+    "score": 0.92347001,
+    "fit_score": 0.958,
+    "readiness_score": 0.737994,
+    "credibility_score": 0.839416,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.425993,
+      "open_to_work": 1.0,
+      "response_rate": 0.81,
+      "response_speed": 0.784664,
+      "notice_period": 0.818731,
+      "interview_completion": 0.9,
+      "active_search": 0.8,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.6954,
+      "github_or_external": 0.641,
+      "profile_completeness": 0.902,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        3
+      ],
+      "vector_entries": [
+        1,
+        3
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Vector Search",
+      "OpenSearch",
+      "Recommendation Systems",
+      "Learning to Rank",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 3,
+    "reasoning": "Current AI Engineer with 6.9 years; at upGrad as NLP Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 81% recruiter response rate, active 64 days ago."
+  },
+  {
+    "candidate_id": "CAND_0052682",
+    "score": 0.92191683,
+    "fit_score": 0.958,
+    "readiness_score": 0.731837,
+    "credibility_score": 0.82436,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.293269,
+      "open_to_work": 1.0,
+      "response_rate": 0.88,
+      "response_speed": 0.752014,
+      "notice_period": 0.818731,
+      "interview_completion": 0.88,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.5955,
+      "github_or_external": 0.724,
+      "profile_completeness": 0.854,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Embeddings",
+      "FAISS",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 4,
+    "reasoning": "Current NLP Engineer with 6.6 years; at Salesforce as NLP Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 88% recruiter response rate, active 92 days ago."
+  },
+  {
+    "candidate_id": "CAND_0046064",
+    "score": 0.91803378,
+    "fit_score": 0.958,
+    "readiness_score": 0.707906,
+    "credibility_score": 0.80892,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.431711,
+      "open_to_work": 1.0,
+      "response_rate": 0.78,
+      "response_speed": 0.71177,
+      "notice_period": 0.818731,
+      "interview_completion": 0.8,
+      "active_search": 0.6,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.641,
+      "github_or_external": 0.673,
+      "profile_completeness": 0.753,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1,
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Pinecone",
+      "OpenSearch",
+      "Elasticsearch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 5,
+    "reasoning": "Current Senior NLP Engineer with 8.9 years; at Verloop.io as Lead AI Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 30-day notice, 78% recruiter response rate, active 63 days ago."
+  },
+  {
+    "candidate_id": "CAND_0055905",
+    "score": 0.9160727,
+    "fit_score": 0.958,
+    "readiness_score": 0.723875,
+    "credibility_score": 0.72818,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.571209,
+      "open_to_work": 1.0,
+      "response_rate": 0.87,
+      "response_speed": 0.910131,
+      "notice_period": 0.818731,
+      "interview_completion": 0.67,
+      "active_search": 1.0,
+      "location_logistics": 0.1
+    },
+    "credibility_components": {
+      "assessments": 0.69775,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.567,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Elasticsearch",
+      "OpenSearch",
+      "Vector Search",
+      "Information Retrieval",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 6,
+    "reasoning": "Current Senior Machine Learning Engineer with 8.1 years; at Rephrase.ai as Senior Applied Scientist, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 30-day notice, 87% recruiter response rate, active 42 days ago."
+  },
+  {
+    "candidate_id": "CAND_0007412",
+    "score": 0.90789844,
+    "fit_score": 0.9508,
+    "readiness_score": 0.706034,
+    "credibility_score": 0.72916,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.393241,
+      "open_to_work": 1.0,
+      "response_rate": 0.76,
+      "response_speed": 0.82078,
+      "notice_period": 0.246597,
+      "interview_completion": 0.88,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.5295,
+      "github_or_external": 0.36,
+      "profile_completeness": 0.813,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2,
+        3
+      ],
+      "vector_entries": [
+        0,
+        2,
+        3
+      ],
+      "ranking_entries": [
+        1,
+        4
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "named_skill_evidence": [
+      "Pinecone",
+      "Milvus",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 7,
+    "reasoning": "Current Applied ML Engineer with 7.4 years; at Zoho as Applied ML Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 76% recruiter response rate, active 70 days ago."
+  },
+  {
+    "candidate_id": "CAND_0086022",
+    "score": 0.90188496,
+    "fit_score": 0.93226,
+    "readiness_score": 0.71881,
+    "credibility_score": 0.879728,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.372817,
+      "open_to_work": 1.0,
+      "response_rate": 0.55,
+      "response_speed": 0.610588,
+      "notice_period": 1.0,
+      "interview_completion": 0.68,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.8382,
+      "github_or_external": 0.752,
+      "profile_completeness": 0.801,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Sentence Transformers",
+      "Vector Search",
+      "Elasticsearch",
+      "Pinecone",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 8,
+    "reasoning": "Current Senior Applied Scientist with 5.3 years; at Sarvam AI as Senior Applied Scientist, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 0-day notice, 55% recruiter response rate, active 74 days ago."
+  },
+  {
+    "candidate_id": "CAND_0042029",
+    "score": 0.90058591,
+    "fit_score": 0.9508,
+    "readiness_score": 0.614627,
+    "credibility_score": 0.820568,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.363007,
+      "open_to_work": 0.15,
+      "response_rate": 0.67,
+      "response_speed": 0.84226,
+      "notice_period": 0.67032,
+      "interview_completion": 0.74,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.7432,
+      "github_or_external": 0.787,
+      "profile_completeness": 0.53,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Elasticsearch",
+      "OpenSearch",
+      "Weaviate",
+      "Learning to Rank",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 9,
+    "reasoning": "Current Senior Data Scientist with 6.5 years; at Observe.AI as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 45-day notice, 67% recruiter response rate, active 76 days ago."
+  },
+  {
+    "candidate_id": "CAND_0028793",
+    "score": 0.89626515,
+    "fit_score": 0.936367,
+    "readiness_score": 0.637216,
+    "credibility_score": 0.91212,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.435672,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.363007,
+      "open_to_work": 1.0,
+      "response_rate": 0.57,
+      "response_speed": 0.868634,
+      "notice_period": 0.246597,
+      "interview_completion": 0.7,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.802,
+      "github_or_external": 0.831,
+      "profile_completeness": 0.959,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Learning to Rank",
+      "Information Retrieval",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 10,
+    "reasoning": "Current Search Engineer with 7.2 years; at Amazon as Senior Data Scientist, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 57% recruiter response rate, active 76 days ago."
+  },
+  {
+    "candidate_id": "CAND_0077337",
+    "score": 0.89025626,
+    "fit_score": 0.910384,
+    "readiness_score": 0.801457,
+    "credibility_score": 0.79104,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.644036,
+      "open_to_work": 1.0,
+      "response_rate": 0.95,
+      "response_speed": 0.805198,
+      "notice_period": 0.548812,
+      "interview_completion": 0.73,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.632,
+      "github_or_external": 0.68,
+      "profile_completeness": 0.646,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        2,
+        3
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Sentence Transformers",
+      "Pinecone",
+      "Qdrant",
+      "OpenSearch",
+      "Information Retrieval",
+      "Recommendation Systems",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 11,
+    "reasoning": "Current Staff Machine Learning Engineer with 7 years; at Paytm as Staff Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; I designed an exploration-exploitation policy using Thompson sampling that improved new-user retention by 11% in the first month. Redrob signals: 60-day notice, 95% recruiter response rate, active 33 days ago."
+  },
+  {
+    "candidate_id": "CAND_0049896",
+    "score": 0.88888469,
+    "fit_score": 0.949894,
+    "readiness_score": 0.581658,
+    "credibility_score": 0.68712,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.498941,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.571209,
+      "open_to_work": 1.0,
+      "response_rate": 0.43,
+      "response_speed": 0.526414,
+      "notice_period": 0.367879,
+      "interview_completion": 0.68,
+      "active_search": 0.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.832,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Vector Search",
+      "Information Retrieval",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 12,
+    "reasoning": "Current Search Engineer with 7.3 years; at Unacademy as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 43% recruiter response rate, active 42 days ago."
+  },
+  {
+    "candidate_id": "CAND_0018499",
+    "score": 0.88810709,
+    "fit_score": 0.9,
+    "readiness_score": 0.790793,
+    "credibility_score": 0.94608,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.541543,
+      "open_to_work": 1.0,
+      "response_rate": 0.61,
+      "response_speed": 0.608556,
+      "notice_period": 1.0,
+      "interview_completion": 0.8,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.832,
+      "github_or_external": 0.948,
+      "profile_completeness": 0.98,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Weaviate",
+      "Pinecone",
+      "Milvus",
+      "Recommendation Systems",
+      "Information Retrieval",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 13,
+    "reasoning": "Current Senior Machine Learning Engineer with 7.2 years; at Zomato as Senior Machine Learning Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 15-day notice, 61% recruiter response rate, active 46 days ago."
+  },
+  {
+    "candidate_id": "CAND_0005260",
+    "score": 0.88730898,
+    "fit_score": 0.93226,
+    "readiness_score": 0.63126,
+    "credibility_score": 0.81584,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.520309,
+      "open_to_work": 0.15,
+      "response_rate": 0.86,
+      "response_speed": 0.677057,
+      "notice_period": 0.548812,
+      "interview_completion": 0.73,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.809,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.948,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Embeddings",
+      "Information Retrieval",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 14,
+    "reasoning": "Current Senior NLP Engineer with 5.2 years; at Yellow.ai as Senior NLP Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 60-day notice, 86% recruiter response rate, active 49 days ago."
+  },
+  {
+    "candidate_id": "CAND_0075574",
+    "score": 0.88566404,
+    "fit_score": 0.92506,
+    "readiness_score": 0.747396,
+    "credibility_score": 0.599067,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.571209,
+      "open_to_work": 1.0,
+      "response_rate": 0.58,
+      "response_speed": 0.68901,
+      "notice_period": 0.548812,
+      "interview_completion": 0.96,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.6905,
+      "github_or_external": 0.377,
+      "profile_completeness": 0.508,
+      "verification": 0.666667,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Weaviate",
+      "OpenSearch",
+      "Qdrant",
+      "Vector Search",
+      "Elasticsearch",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 15,
+    "reasoning": "Current Machine Learning Engineer with 5.7 years; at Genpact AI as NLP Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 58% recruiter response rate, active 42 days ago."
+  },
+  {
+    "candidate_id": "CAND_0039754",
+    "score": 0.88382686,
+    "fit_score": 0.902,
+    "readiness_score": 0.784628,
+    "credibility_score": 0.843704,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 0.3
+    },
+    "readiness_components": {
+      "activity_recency": 0.548812,
+      "open_to_work": 1.0,
+      "response_rate": 0.81,
+      "response_speed": 0.725544,
+      "notice_period": 0.818731,
+      "interview_completion": 0.98,
+      "active_search": 0.6,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.7556,
+      "github_or_external": 0.775,
+      "profile_completeness": 0.671,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0,
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "OpenSearch",
+      "Weaviate",
+      "Elasticsearch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 16,
+    "reasoning": "Current Senior Applied Scientist with 16.2 years; at Observe.AI as Senior Applied Scientist, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 30-day notice, 81% recruiter response rate, active 45 days ago."
+  },
+  {
+    "candidate_id": "CAND_0069905",
+    "score": 0.88365016,
+    "fit_score": 0.921078,
+    "readiness_score": 0.694168,
+    "credibility_score": 0.76248,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.403868,
+      "open_to_work": 1.0,
+      "response_rate": 0.78,
+      "response_speed": 0.563643,
+      "notice_period": 0.367879,
+      "interview_completion": 0.93,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.713,
+      "github_or_external": 0.448,
+      "profile_completeness": 0.636,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0,
+        1,
+        2
+      ],
+      "ranking_entries": [
+        2
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Weaviate",
+      "Recommendation Systems",
+      "Learning to Rank",
+      "Flask",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 17,
+    "reasoning": "Current Applied ML Engineer with 6.6 years; at Nykaa as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 78% recruiter response rate, active 68 days ago."
+  },
+  {
+    "candidate_id": "CAND_0046525",
+    "score": 0.88294425,
+    "fit_score": 0.9,
+    "readiness_score": 0.816177,
+    "credibility_score": 0.776824,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.618783,
+      "open_to_work": 1.0,
+      "response_rate": 0.88,
+      "response_speed": 0.904837,
+      "notice_period": 0.548812,
+      "interview_completion": 0.81,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.8456,
+      "github_or_external": 0.367,
+      "profile_completeness": 0.628,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Elasticsearch",
+      "Qdrant",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 18,
+    "reasoning": "Current Senior Machine Learning Engineer with 6.1 years; at LinkedIn as Senior Machine Learning Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 60-day notice, 88% recruiter response rate, active 36 days ago."
+  },
+  {
+    "candidate_id": "CAND_0044883",
+    "score": 0.87965125,
+    "fit_score": 0.9508,
+    "readiness_score": 0.505815,
+    "credibility_score": 0.684787,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.499907,
+      "open_to_work": 0.15,
+      "response_rate": 0.84,
+      "response_speed": 0.786628,
+      "notice_period": 0.367879,
+      "interview_completion": 0.77,
+      "active_search": 0.2,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.705,
+      "profile_completeness": 0.582,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2
+      ],
+      "vector_entries": [
+        0,
+        2
+      ],
+      "ranking_entries": [
+        2,
+        3
+      ],
+      "evaluation_entries": [
+        0,
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 19,
+    "reasoning": "Current AI Engineer with 6.3 years; at Mad Street Den as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 84% recruiter response rate, active 52 days ago."
+  },
+  {
+    "candidate_id": "CAND_0029367",
+    "score": 0.87846578,
+    "fit_score": 0.91336,
+    "readiness_score": 0.750373,
+    "credibility_score": 0.639243,
+    "fit_components": {
+      "retrieval_depth": 0.814,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.594521,
+      "open_to_work": 1.0,
+      "response_rate": 0.77,
+      "response_speed": 0.937067,
+      "notice_period": 0.367879,
+      "interview_completion": 0.58,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.8144,
+      "github_or_external": 0.398,
+      "profile_completeness": 0.547,
+      "verification": 0.666667,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0,
+        1,
+        2
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "FAISS",
+      "Pinecone",
+      "Vector Search",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 20,
+    "reasoning": "Current Senior Data Scientist with 5.7 years; at Vedantu as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 77% recruiter response rate, active 39 days ago."
+  },
+  {
+    "candidate_id": "CAND_0074225",
+    "score": 0.87839027,
+    "fit_score": 0.91066,
+    "readiness_score": 0.743439,
+    "credibility_score": 0.70004,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.594521,
+      "open_to_work": 1.0,
+      "response_rate": 0.91,
+      "response_speed": 0.752641,
+      "notice_period": 0.246597,
+      "interview_completion": 0.8,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.679333,
+      "github_or_external": 0.543,
+      "profile_completeness": 0.74,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Elasticsearch",
+      "Milvus",
+      "Qdrant",
+      "Vector Search",
+      "Recommendation Systems",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 21,
+    "reasoning": "Current Machine Learning Engineer with 4.3 years; at Mad Street Den as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 91% recruiter response rate, active 39 days ago."
+  },
+  {
+    "candidate_id": "CAND_0030953",
+    "score": 0.87790404,
+    "fit_score": 0.944123,
+    "readiness_score": 0.525816,
+    "credibility_score": 0.707347,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.441226,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.353455,
+      "open_to_work": 0.15,
+      "response_rate": 0.63,
+      "response_speed": 0.596009,
+      "notice_period": 0.67032,
+      "interview_completion": 0.62,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.6765,
+      "github_or_external": 0.21,
+      "profile_completeness": 0.852,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2,
+        4
+      ],
+      "vector_entries": [
+        2,
+        4
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        3
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "ownership_entries": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "Weaviate",
+      "Learning to Rank",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 22,
+    "reasoning": "Current Search Engineer with 7.8 years; at PharmEasy as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 45-day notice, 63% recruiter response rate, active 78 days ago."
+  },
+  {
+    "candidate_id": "CAND_0010257",
+    "score": 0.87469348,
+    "fit_score": 0.906064,
+    "readiness_score": 0.720468,
+    "credibility_score": 0.761203,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.541543,
+      "open_to_work": 1.0,
+      "response_rate": 0.72,
+      "response_speed": 0.680451,
+      "notice_period": 0.246597,
+      "interview_completion": 0.92,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.6974,
+      "github_or_external": 0.455,
+      "profile_completeness": 0.851,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Milvus",
+      "OpenSearch",
+      "Qdrant",
+      "Recommendation Systems",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 23,
+    "reasoning": "Current Senior Data Scientist with 6.5 years; at Google as Senior Data Scientist, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 120-day notice, 72% recruiter response rate, active 46 days ago."
+  },
+  {
+    "candidate_id": "CAND_0008425",
+    "score": 0.8746314,
+    "fit_score": 0.914163,
+    "readiness_score": 0.659816,
+    "credibility_score": 0.78484,
+    "fit_components": {
+      "retrieval_depth": 0.817344,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.425993,
+      "open_to_work": 1.0,
+      "response_rate": 0.66,
+      "response_speed": 0.913931,
+      "notice_period": 0.367879,
+      "interview_completion": 0.77,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.778,
+      "github_or_external": 0.533,
+      "profile_completeness": 0.572,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Semantic Search",
+      "Qdrant",
+      "Learning to Rank",
+      "Recommendation Systems",
+      "Information Retrieval",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 24,
+    "reasoning": "Current Senior NLP Engineer with 7.8 years; at Amazon as Lead AI Engineer, career evidence names embedding, BGE, Pinecone, ranking, learning-to-rank. Redrob signals: 90-day notice, 66% recruiter response rate, active 64 days ago."
+  },
+  {
+    "candidate_id": "CAND_0052328",
+    "score": 0.87287855,
+    "fit_score": 0.895164,
+    "readiness_score": 0.763195,
+    "credibility_score": 0.792573,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.491641,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.305237,
+      "open_to_work": 1.0,
+      "response_rate": 0.79,
+      "response_speed": 0.766567,
+      "notice_period": 0.818731,
+      "interview_completion": 0.95,
+      "active_search": 0.8,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.7555,
+      "github_or_external": 0.776,
+      "profile_completeness": 0.767,
+      "verification": 0.333333,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "OpenSearch",
+      "Vector Search",
+      "Recommendation Systems",
+      "Learning to Rank",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 25,
+    "reasoning": "Current Recommendation Systems Engineer with 6.5 years; at Amazon as Recommendation Systems Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 79% recruiter response rate, active 89 days ago."
+  },
+  {
+    "candidate_id": "CAND_0083307",
+    "score": 0.87053289,
+    "fit_score": 0.921078,
+    "readiness_score": 0.614528,
+    "credibility_score": 0.7072,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.267135,
+      "open_to_work": 1.0,
+      "response_rate": 0.7,
+      "response_speed": 0.807214,
+      "notice_period": 0.246597,
+      "interview_completion": 0.83,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.692,
+      "profile_completeness": 0.53,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2
+      ],
+      "vector_entries": [
+        0,
+        2
+      ],
+      "ranking_entries": [
+        1,
+        3
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "Pinecone",
+      "Weaviate",
+      "Vector Search",
+      "Learning to Rank",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 26,
+    "reasoning": "Current Search Engineer with 7.8 years; at CRED as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 70% recruiter response rate, active 99 days ago."
+  },
+  {
+    "candidate_id": "CAND_0068811",
+    "score": 0.86900154,
+    "fit_score": 0.9,
+    "readiness_score": 0.756417,
+    "credibility_score": 0.653347,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.602501,
+      "open_to_work": 1.0,
+      "response_rate": 0.42,
+      "response_speed": 0.801182,
+      "notice_period": 0.818731,
+      "interview_completion": 0.77,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.526,
+      "github_or_external": 0.231,
+      "profile_completeness": 0.714,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        3
+      ],
+      "ownership_entries": [
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Vector Search",
+      "Qdrant",
+      "Pinecone",
+      "OpenSearch",
+      "Weaviate"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 27,
+    "reasoning": "Current Applied ML Engineer with 8 years; at Yellow.ai as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 42% recruiter response rate, active 38 days ago."
+  },
+  {
+    "candidate_id": "CAND_0002025",
+    "score": 0.86841756,
+    "fit_score": 0.884644,
+    "readiness_score": 0.789042,
+    "credibility_score": 0.80868,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.644036,
+      "open_to_work": 1.0,
+      "response_rate": 0.8,
+      "response_speed": 0.840157,
+      "notice_period": 0.818731,
+      "interview_completion": 0.81,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.969,
+      "profile_completeness": 0.818,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "FAISS",
+      "OpenSearch",
+      "Weaviate",
+      "Pinecone",
+      "Recommendation Systems",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 28,
+    "reasoning": "Current Senior AI Engineer with 5.9 years; at Apple as Senior AI Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; I designed an exploration-exploitation policy using Thompson sampling that improved new-user retention by 11% in the first month. Redrob signals: 30-day notice, 80% recruiter response rate, active 33 days ago."
+  },
+  {
+    "candidate_id": "CAND_0037944",
+    "score": 0.8675538,
+    "fit_score": 0.91066,
+    "readiness_score": 0.624029,
+    "credibility_score": 0.793776,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.270721,
+      "open_to_work": 1.0,
+      "response_rate": 0.42,
+      "response_speed": 0.755784,
+      "notice_period": 0.818731,
+      "interview_completion": 0.62,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.8354,
+      "github_or_external": 0.83,
+      "profile_completeness": 0.733,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Sentence Transformers",
+      "Vector Search",
+      "OpenSearch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 29,
+    "reasoning": "Current Senior Data Scientist with 4.9 years; at PolicyBazaar as Applied ML Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 42% recruiter response rate, active 98 days ago."
+  },
+  {
+    "candidate_id": "CAND_0095528",
+    "score": 0.8670291,
+    "fit_score": 0.906064,
+    "readiness_score": 0.674942,
+    "credibility_score": 0.726283,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.473944,
+      "open_to_work": 1.0,
+      "response_rate": 0.55,
+      "response_speed": 0.641359,
+      "notice_period": 0.67032,
+      "interview_completion": 0.83,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.6874,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.779,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "OpenSearch",
+      "Vector Search",
+      "Qdrant",
+      "Elasticsearch",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 30,
+    "reasoning": "Current Senior Data Scientist with 5.3 years; at Netflix as Senior Data Scientist, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 45-day notice, 55% recruiter response rate, active 56 days ago."
+  },
+  {
+    "candidate_id": "CAND_0050876",
+    "score": 0.86573323,
+    "fit_score": 0.903472,
+    "readiness_score": 0.629355,
+    "credibility_score": 0.8614,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.9232,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.644036,
+      "open_to_work": 1.0,
+      "response_rate": 0.67,
+      "response_speed": 0.515561,
+      "notice_period": 0.367879,
+      "interview_completion": 0.97,
+      "active_search": 0.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.659667,
+      "github_or_external": 0.861,
+      "profile_completeness": 0.818,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Qdrant",
+      "FAISS",
+      "OpenSearch",
+      "Python",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 31,
+    "reasoning": "Current Applied ML Engineer with 6 years; at Yellow.ai as AI Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 90-day notice, 67% recruiter response rate, active 33 days ago."
+  },
+  {
+    "candidate_id": "CAND_0030031",
+    "score": 0.86435973,
+    "fit_score": 0.906064,
+    "readiness_score": 0.665428,
+    "credibility_score": 0.697632,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.610588,
+      "open_to_work": 0.15,
+      "response_rate": 0.94,
+      "response_speed": 0.551103,
+      "notice_period": 0.818731,
+      "interview_completion": 0.81,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.6788,
+      "github_or_external": 0.324,
+      "profile_completeness": 0.812,
+      "verification": 1.0,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Milvus",
+      "Vector Search",
+      "Information Retrieval",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 32,
+    "reasoning": "Current AI Engineer with 5.7 years; at Microsoft as AI Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 30-day notice, 94% recruiter response rate, active 37 days ago."
+  },
+  {
+    "candidate_id": "CAND_0080766",
+    "score": 0.86143093,
+    "fit_score": 0.899419,
+    "readiness_score": 0.639365,
+    "credibility_score": 0.8158,
+    "fit_components": {
+      "retrieval_depth": 0.755912,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.344154,
+      "open_to_work": 0.15,
+      "response_rate": 0.66,
+      "response_speed": 0.729181,
+      "notice_period": 1.0,
+      "interview_completion": 0.88,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.845,
+      "github_or_external": 0.329,
+      "profile_completeness": 0.92,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        3
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        2,
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        2,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Elasticsearch",
+      "OpenSearch",
+      "Milvus",
+      "Information Retrieval Systems",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 33,
+    "reasoning": "Current Staff Machine Learning Engineer with 8.8 years; at Haptik as Senior Machine Learning Engineer, career evidence names semantic search, sentence-transformer, BGE, embedding, NDCG; The new system reduced p95 retrieval latency by 60% while improving NDCG@10 by 18% on our held-out eval set. Redrob signals: 0-day notice, 66% recruiter response rate, active 80 days ago."
+  },
+  {
+    "candidate_id": "CAND_0096142",
+    "score": 0.86092829,
+    "fit_score": 0.880324,
+    "readiness_score": 0.745502,
+    "credibility_score": 0.842947,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.666,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.602501,
+      "open_to_work": 1.0,
+      "response_rate": 0.84,
+      "response_speed": 0.94098,
+      "notice_period": 0.246597,
+      "interview_completion": 0.55,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.865,
+      "github_or_external": 0.805,
+      "profile_completeness": 0.673,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Weaviate",
+      "Pinecone",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 34,
+    "reasoning": "Current Applied ML Engineer with 5 years; at BYJU'S as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 120-day notice, 84% recruiter response rate, active 38 days ago."
+  },
+  {
+    "candidate_id": "CAND_0005649",
+    "score": 0.85993301,
+    "fit_score": 0.9,
+    "readiness_score": 0.666967,
+    "credibility_score": 0.704547,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.367879,
+      "open_to_work": 1.0,
+      "response_rate": 0.57,
+      "response_speed": 0.611097,
+      "notice_period": 0.367879,
+      "interview_completion": 0.88,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.807,
+      "profile_completeness": 0.578,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [
+        1,
+        3
+      ],
+      "evaluation_entries": [
+        1,
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Weaviate",
+      "Recommendation Systems",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 35,
+    "reasoning": "Current Senior Data Scientist with 7.4 years; at Aganitha as Recommendation Systems Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 57% recruiter response rate, active 75 days ago."
+  },
+  {
+    "candidate_id": "CAND_0017960",
+    "score": 0.85873339,
+    "fit_score": 0.886645,
+    "readiness_score": 0.724797,
+    "credibility_score": 0.749227,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.478445,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.437505,
+      "open_to_work": 1.0,
+      "response_rate": 0.72,
+      "response_speed": 0.745774,
+      "notice_period": 0.548812,
+      "interview_completion": 0.64,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.924,
+      "profile_completeness": 0.711,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "Information Retrieval",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 36,
+    "reasoning": "Current Recommendation Systems Engineer with 7.7 years; at Sarvam AI as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 72% recruiter response rate, active 62 days ago."
+  },
+  {
+    "candidate_id": "CAND_0005538",
+    "score": 0.85824909,
+    "fit_score": 0.8812,
+    "readiness_score": 0.705085,
+    "credibility_score": 0.88008,
+    "fit_components": {
+      "retrieval_depth": 0.68,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.571209,
+      "open_to_work": 1.0,
+      "response_rate": 0.81,
+      "response_speed": 0.789254,
+      "notice_period": 0.367879,
+      "interview_completion": 0.76,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.929,
+      "github_or_external": 0.58,
+      "profile_completeness": 0.882,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        3
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        3
+      ],
+      "evaluation_entries": [
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Information Retrieval Systems",
+      "Python",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 37,
+    "reasoning": "Current Senior AI Engineer with 5.9 years; at Glance as Lead AI Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; I designed an exploration-exploitation policy using Thompson sampling that improved new-user retention by 11% in the first month. Redrob signals: 90-day notice, 81% recruiter response rate, active 42 days ago."
+  },
+  {
+    "candidate_id": "CAND_0039521",
+    "score": 0.85577677,
+    "fit_score": 0.9172,
+    "readiness_score": 0.541391,
+    "credibility_score": 0.66584,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 1.0,
+      "experience_fit": 0.58
+    },
+    "readiness_components": {
+      "activity_recency": 0.353455,
+      "open_to_work": 0.15,
+      "response_rate": 0.41,
+      "response_speed": 0.835967,
+      "notice_period": 0.818731,
+      "interview_completion": 0.81,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.743,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.672,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Embeddings",
+      "Sentence Transformers",
+      "Weaviate",
+      "Qdrant",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 38,
+    "reasoning": "Current Search Engineer with 3 years; at Salesforce as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 41% recruiter response rate, active 78 days ago."
+  },
+  {
+    "candidate_id": "CAND_0081686",
+    "score": 0.85463726,
+    "fit_score": 0.911705,
+    "readiness_score": 0.532686,
+    "credibility_score": 0.7558,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.9232,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.425993,
+      "open_to_work": 0.15,
+      "response_rate": 0.91,
+      "response_speed": 0.563174,
+      "notice_period": 0.548812,
+      "interview_completion": 0.86,
+      "active_search": 1.0,
+      "location_logistics": 0.1
+    },
+    "credibility_components": {
+      "assessments": 0.7145,
+      "github_or_external": 0.464,
+      "profile_completeness": 0.572,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "FAISS",
+      "Milvus",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 39,
+    "reasoning": "Current Search Engineer with 6 years; at Zoho as AI Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 60-day notice, 91% recruiter response rate, active 64 days ago."
+  },
+  {
+    "candidate_id": "CAND_0084819",
+    "score": 0.85445702,
+    "fit_score": 0.891558,
+    "readiness_score": 0.657087,
+    "credibility_score": 0.75916,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.428798,
+      "product_ownership": 1.0,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.513417,
+      "open_to_work": 1.0,
+      "response_rate": 0.74,
+      "response_speed": 0.6435,
+      "notice_period": 0.246597,
+      "interview_completion": 0.82,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.7735,
+      "github_or_external": 0.556,
+      "profile_completeness": 0.952,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Sentence Transformers",
+      "OpenSearch",
+      "Weaviate",
+      "Recommendation Systems",
+      "Information Retrieval",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 40,
+    "reasoning": "Current Search Engineer with 4.5 years; at Dream11 as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 74% recruiter response rate, active 50 days ago."
+  },
+  {
+    "candidate_id": "CAND_0065195",
+    "score": 0.85385602,
+    "fit_score": 0.880705,
+    "readiness_score": 0.735875,
+    "credibility_score": 0.72028,
+    "fit_components": {
+      "retrieval_depth": 0.797174,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.293836,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.627089,
+      "open_to_work": 1.0,
+      "response_rate": 0.8,
+      "response_speed": 0.827649,
+      "notice_period": 0.67032,
+      "interview_completion": 0.91,
+      "active_search": 0.4,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.606,
+      "github_or_external": 0.873,
+      "profile_completeness": 0.564,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Elasticsearch",
+      "Qdrant",
+      "Learning to Rank",
+      "Django"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 41,
+    "reasoning": "Current Search Engineer with 5.1 years; at CRED as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 45-day notice, 80% recruiter response rate, active 35 days ago."
+  },
+  {
+    "candidate_id": "CAND_0041669",
+    "score": 0.85364572,
+    "fit_score": 0.872774,
+    "readiness_score": 0.753536,
+    "credibility_score": 0.800227,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.26774,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.330659,
+      "open_to_work": 1.0,
+      "response_rate": 0.77,
+      "response_speed": 0.969637,
+      "notice_period": 0.548812,
+      "interview_completion": 0.93,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.799,
+      "github_or_external": 0.709,
+      "profile_completeness": 0.625,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "FAISS",
+      "Milvus",
+      "Weaviate",
+      "Qdrant",
+      "Information Retrieval",
+      "Flask"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 42,
+    "reasoning": "Current Recommendation Systems Engineer with 8 years; at Mad Street Den as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 77% recruiter response rate, active 83 days ago."
+  },
+  {
+    "candidate_id": "CAND_0007009",
+    "score": 0.85235517,
+    "fit_score": 0.87826,
+    "readiness_score": 0.724313,
+    "credibility_score": 0.760427,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.260106,
+      "open_to_work": 1.0,
+      "response_rate": 0.62,
+      "response_speed": 0.705864,
+      "notice_period": 0.818731,
+      "interview_completion": 0.87,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.512,
+      "github_or_external": 0.692,
+      "profile_completeness": 0.828,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0,
+        1,
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Sentence Transformers",
+      "Weaviate",
+      "OpenSearch",
+      "Learning to Rank",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 43,
+    "reasoning": "Current Recommendation Systems Engineer with 7.9 years; at Wysa as Recommendation Systems Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 62% recruiter response rate, active 101 days ago."
+  },
+  {
+    "candidate_id": "CAND_0011432",
+    "score": 0.85149658,
+    "fit_score": 0.8928,
+    "readiness_score": 0.635586,
+    "credibility_score": 0.735488,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.249907,
+      "open_to_work": 1.0,
+      "response_rate": 0.67,
+      "response_speed": 0.652137,
+      "notice_period": 0.548812,
+      "interview_completion": 0.83,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.6592,
+      "github_or_external": 0.2,
+      "profile_completeness": 0.858,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "OpenSearch",
+      "Elasticsearch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 44,
+    "reasoning": "Current Senior Data Scientist with 7.6 years; at Krutrim as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 67% recruiter response rate, active 104 days ago."
+  },
+  {
+    "candidate_id": "CAND_0044855",
+    "score": 0.85113185,
+    "fit_score": 0.9,
+    "readiness_score": 0.572139,
+    "credibility_score": 0.775075,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.42035,
+      "open_to_work": 0.15,
+      "response_rate": 0.57,
+      "response_speed": 0.970446,
+      "notice_period": 0.548812,
+      "interview_completion": 0.9,
+      "active_search": 0.6,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.6892,
+      "github_or_external": 0.467,
+      "profile_completeness": 0.935,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0,
+        2
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "OpenSearch",
+      "Pinecone",
+      "Vector Search",
+      "Qdrant",
+      "Learning to Rank",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 45,
+    "reasoning": "Current Senior Data Scientist with 6.6 years; at Flipkart as Senior Data Scientist, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 57% recruiter response rate, active 65 days ago."
+  },
+  {
+    "candidate_id": "CAND_0052335",
+    "score": 0.8502698,
+    "fit_score": 0.895338,
+    "readiness_score": 0.64531,
+    "credibility_score": 0.64404,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.348773,
+      "open_to_work": 1.0,
+      "response_rate": 0.79,
+      "response_speed": 0.796522,
+      "notice_period": 0.548812,
+      "interview_completion": 0.59,
+      "active_search": 1.0,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.209,
+      "profile_completeness": 0.739,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Sentence Transformers",
+      "Learning to Rank",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 46,
+    "reasoning": "Current Applied ML Engineer with 6.4 years; at Wysa as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 79% recruiter response rate, active 79 days ago."
+  },
+  {
+    "candidate_id": "CAND_0040887",
+    "score": 0.84719995,
+    "fit_score": 0.87322,
+    "readiness_score": 0.740858,
+    "credibility_score": 0.69696,
+    "fit_components": {
+      "retrieval_depth": 0.814,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.627089,
+      "open_to_work": 1.0,
+      "response_rate": 0.84,
+      "response_speed": 0.603003,
+      "notice_period": 1.0,
+      "interview_completion": 0.8,
+      "active_search": 1.0,
+      "location_logistics": 0.1
+    },
+    "credibility_components": {
+      "assessments": 0.706667,
+      "github_or_external": 0.342,
+      "profile_completeness": 0.931,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "FAISS",
+      "Milvus",
+      "Recommendation Systems",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 47,
+    "reasoning": "Current Machine Learning Engineer with 4.7 years; at Unacademy as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 15-day notice, 84% recruiter response rate, active 35 days ago."
+  },
+  {
+    "candidate_id": "CAND_0078002",
+    "score": 0.84643017,
+    "fit_score": 0.871155,
+    "readiness_score": 0.701733,
+    "credibility_score": 0.81716,
+    "fit_components": {
+      "retrieval_depth": 0.762435,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.324904,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.403868,
+      "open_to_work": 1.0,
+      "response_rate": 0.86,
+      "response_speed": 0.636566,
+      "notice_period": 0.548812,
+      "interview_completion": 0.86,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.7445,
+      "github_or_external": 0.506,
+      "profile_completeness": 0.858,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Weaviate",
+      "Flask",
+      "FastAPI"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 48,
+    "reasoning": "Current Machine Learning Engineer with 6.3 years; at Genpact AI as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 60-day notice, 86% recruiter response rate, active 68 days ago."
+  },
+  {
+    "candidate_id": "CAND_0061655",
+    "score": 0.84587417,
+    "fit_score": 0.879695,
+    "readiness_score": 0.691215,
+    "credibility_score": 0.69332,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.486234,
+      "product_ownership": 0.9232,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.602501,
+      "open_to_work": 0.15,
+      "response_rate": 0.88,
+      "response_speed": 0.671438,
+      "notice_period": 1.0,
+      "interview_completion": 0.85,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.565,
+      "profile_completeness": 0.977,
+      "verification": 1.0,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Pinecone",
+      "Qdrant",
+      "OpenSearch",
+      "Elasticsearch",
+      "PyTorch",
+      "Flask"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 49,
+    "reasoning": "Current Machine Learning Engineer with 4.6 years; at Google as Recommendation Systems Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 15-day notice, 88% recruiter response rate, active 38 days ago."
+  },
+  {
+    "candidate_id": "CAND_0058575",
+    "score": 0.84556663,
+    "fit_score": 0.88762,
+    "readiness_score": 0.667315,
+    "credibility_score": 0.619347,
+    "fit_components": {
+      "retrieval_depth": 0.814,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.32628,
+      "open_to_work": 1.0,
+      "response_rate": 0.69,
+      "response_speed": 0.874444,
+      "notice_period": 0.367879,
+      "interview_completion": 0.68,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.349,
+      "profile_completeness": 0.618,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Pinecone",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 50,
+    "reasoning": "Current AI Engineer with 5.8 years; at Aganitha as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 69% recruiter response rate, active 84 days ago."
+  },
+  {
+    "candidate_id": "CAND_0075439",
+    "score": 0.84505233,
+    "fit_score": 0.8856,
+    "readiness_score": 0.594449,
+    "credibility_score": 0.83164,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.499907,
+      "open_to_work": 0.15,
+      "response_rate": 0.56,
+      "response_speed": 0.775563,
+      "notice_period": 0.818731,
+      "interview_completion": 0.83,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.678,
+      "github_or_external": 0.663,
+      "profile_completeness": 0.852,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Embeddings",
+      "Elasticsearch",
+      "OpenSearch",
+      "Vector Search",
+      "Learning to Rank",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 51,
+    "reasoning": "Current Machine Learning Engineer with 4.3 years; at Flipkart as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 56% recruiter response rate, active 52 days ago."
+  },
+  {
+    "candidate_id": "CAND_0051004",
+    "score": 0.8445797,
+    "fit_score": 0.866099,
+    "readiness_score": 0.786303,
+    "credibility_score": 0.64318,
+    "fit_components": {
+      "retrieval_depth": 0.7,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.524991,
+      "product_ownership": 1.0,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.486752,
+      "open_to_work": 1.0,
+      "response_rate": 0.41,
+      "response_speed": 0.939413,
+      "notice_period": 1.0,
+      "interview_completion": 1.0,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.75425,
+      "github_or_external": 0.308,
+      "profile_completeness": 0.566,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "Qdrant",
+      "Vector Search",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 52,
+    "reasoning": "Current Senior Data Scientist with 4.7 years; at CRED as Senior Data Scientist, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 15-day notice, 41% recruiter response rate, active 54 days ago."
+  },
+  {
+    "candidate_id": "CAND_0041611",
+    "score": 0.84385057,
+    "fit_score": 0.93226,
+    "readiness_score": 0.340041,
+    "credibility_score": 0.70384,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.063292,
+      "open_to_work": 0.15,
+      "response_rate": 0.07,
+      "response_speed": 0.239508,
+      "notice_period": 0.818731,
+      "interview_completion": 0.68,
+      "active_search": 1.0,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.939,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.653,
+      "verification": 1.0,
+      "profile_consistency": 0.68
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Qdrant",
+      "Weaviate",
+      "OpenSearch",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.32,
+    "anomalies": [
+      "activity predates signup"
+    ],
+    "rank": 53,
+    "reasoning": "Current Staff Machine Learning Engineer with 6.4 years; at Locobuzz as Staff Machine Learning Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 30-day notice, 7% recruiter response rate, active 207 days ago."
+  },
+  {
+    "candidate_id": "CAND_0098846",
+    "score": 0.84222678,
+    "fit_score": 0.863078,
+    "readiness_score": 0.726788,
+    "credibility_score": 0.8004,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.414783,
+      "open_to_work": 1.0,
+      "response_rate": 0.62,
+      "response_speed": 0.904837,
+      "notice_period": 0.67032,
+      "interview_completion": 0.8,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.862,
+      "profile_completeness": 0.9,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 54,
+    "reasoning": "Current AI Engineer with 7.6 years; at Swiggy as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 45-day notice, 62% recruiter response rate, active 66 days ago."
+  },
+  {
+    "candidate_id": "CAND_0030348",
+    "score": 0.84158515,
+    "fit_score": 0.871565,
+    "readiness_score": 0.707522,
+    "credibility_score": 0.69848,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.6372,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.301194,
+      "open_to_work": 1.0,
+      "response_rate": 0.54,
+      "response_speed": 0.772982,
+      "notice_period": 0.67032,
+      "interview_completion": 0.93,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.87,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.873,
+      "verification": 1.0,
+      "profile_consistency": 0.6
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Vector Search",
+      "Elasticsearch",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.4,
+    "anomalies": [
+      "4 skill durations exceed career length"
+    ],
+    "rank": 55,
+    "reasoning": "Current Machine Learning Engineer with 4.5 years; at PolicyBazaar as Senior Data Scientist, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 45-day notice, 54% recruiter response rate, active 90 days ago."
+  },
+  {
+    "candidate_id": "CAND_0053591",
+    "score": 0.84054606,
+    "fit_score": 0.86706,
+    "readiness_score": 0.670089,
+    "credibility_score": 0.848907,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.571209,
+      "open_to_work": 1.0,
+      "response_rate": 0.81,
+      "response_speed": 0.545165,
+      "notice_period": 0.548812,
+      "interview_completion": 0.97,
+      "active_search": 1.0,
+      "location_logistics": 0.1
+    },
+    "credibility_components": {
+      "assessments": 0.901,
+      "github_or_external": 0.758,
+      "profile_completeness": 0.715,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Sentence Transformers",
+      "Milvus",
+      "OpenSearch",
+      "Qdrant"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 56,
+    "reasoning": "Current AI Engineer with 5.3 years; at Swiggy as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 81% recruiter response rate, active 42 days ago."
+  },
+  {
+    "candidate_id": "CAND_0041610",
+    "score": 0.84050564,
+    "fit_score": 0.858972,
+    "readiness_score": 0.760848,
+    "credibility_score": 0.74476,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.498941,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.548812,
+      "open_to_work": 1.0,
+      "response_rate": 0.52,
+      "response_speed": 0.960789,
+      "notice_period": 0.818731,
+      "interview_completion": 0.8,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.643,
+      "github_or_external": 0.521,
+      "profile_completeness": 0.539,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        3
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Elasticsearch",
+      "OpenSearch",
+      "Learning to Rank",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 57,
+    "reasoning": "Current Recommendation Systems Engineer with 6.7 years; at InMobi as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 52% recruiter response rate, active 45 days ago."
+  },
+  {
+    "candidate_id": "CAND_0054123",
+    "score": 0.83929189,
+    "fit_score": 0.887151,
+    "readiness_score": 0.58817,
+    "credibility_score": 0.70732,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.47846,
+      "product_ownership": 0.9232,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.506617,
+      "open_to_work": 0.15,
+      "response_rate": 0.87,
+      "response_speed": 0.545165,
+      "notice_period": 0.548812,
+      "interview_completion": 0.71,
+      "active_search": 0.2,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.718333,
+      "github_or_external": 0.715,
+      "profile_completeness": 0.512,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Weaviate",
+      "Qdrant",
+      "Vector Search",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 58,
+    "reasoning": "Current Applied ML Engineer with 4.7 years; at Meta as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 60-day notice, 87% recruiter response rate, active 51 days ago."
+  },
+  {
+    "candidate_id": "CAND_0071974",
+    "score": 0.83812203,
+    "fit_score": 0.856163,
+    "readiness_score": 0.701998,
+    "credibility_score": 0.89618,
+    "fit_components": {
+      "retrieval_depth": 0.817344,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.377822,
+      "open_to_work": 1.0,
+      "response_rate": 0.76,
+      "response_speed": 0.72736,
+      "notice_period": 0.67032,
+      "interview_completion": 0.85,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.79675,
+      "github_or_external": 0.828,
+      "profile_completeness": 0.871,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Sentence Transformers",
+      "Weaviate",
+      "Pinecone",
+      "Qdrant",
+      "Elasticsearch",
+      "Learning to Rank",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 59,
+    "reasoning": "Current Senior AI Engineer with 7.8 years; at Netflix as Senior AI Engineer, career evidence names embedding, BGE, Pinecone, ranking, learning-to-rank. Redrob signals: 45-day notice, 76% recruiter response rate, active 73 days ago."
+  },
+  {
+    "candidate_id": "CAND_0094759",
+    "score": 0.83678642,
+    "fit_score": 0.9,
+    "readiness_score": 0.44388,
+    "credibility_score": 0.82164,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.102284,
+      "open_to_work": 0.15,
+      "response_rate": 0.11,
+      "response_speed": 0.160013,
+      "notice_period": 0.818731,
+      "interview_completion": 0.94,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.7265,
+      "github_or_external": 0.762,
+      "profile_completeness": 0.593,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Qdrant",
+      "Vector Search",
+      "FAISS",
+      "Weaviate",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 60,
+    "reasoning": "Current Lead AI Engineer with 8.6 years; at Apple as Senior NLP Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 30-day notice, 11% recruiter response rate, active 171 days ago."
+  },
+  {
+    "candidate_id": "CAND_0041568",
+    "score": 0.83670801,
+    "fit_score": 0.9,
+    "readiness_score": 0.513744,
+    "credibility_score": 0.638427,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.330659,
+      "open_to_work": 1.0,
+      "response_rate": 0.52,
+      "response_speed": 0.641359,
+      "notice_period": 0.367879,
+      "interview_completion": 0.79,
+      "active_search": 0.6,
+      "location_logistics": 0.1
+    },
+    "credibility_components": {
+      "assessments": 0.708,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.574,
+      "verification": 0.666667,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Weaviate",
+      "Vector Search",
+      "Qdrant",
+      "Pinecone",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 61,
+    "reasoning": "Current Search Engineer with 5.2 years; at Salesforce as Senior Data Scientist, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 52% recruiter response rate, active 83 days ago."
+  },
+  {
+    "candidate_id": "CAND_0031593",
+    "score": 0.83459023,
+    "fit_score": 0.87426,
+    "readiness_score": 0.648654,
+    "credibility_score": 0.66744,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.260106,
+      "open_to_work": 1.0,
+      "response_rate": 0.58,
+      "response_speed": 0.944122,
+      "notice_period": 0.367879,
+      "interview_completion": 0.79,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.587,
+      "github_or_external": 0.232,
+      "profile_completeness": 0.501,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Elasticsearch",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 62,
+    "reasoning": "Current Search Engineer with 7.8 years; at Unacademy as NLP Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 58% recruiter response rate, active 101 days ago."
+  },
+  {
+    "candidate_id": "CAND_0099401",
+    "score": 0.83277722,
+    "fit_score": 0.897345,
+    "readiness_score": 0.509416,
+    "credibility_score": 0.6146,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.492813,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.652681,
+      "open_to_work": 0.15,
+      "response_rate": 0.42,
+      "response_speed": 0.629707,
+      "notice_period": 0.367879,
+      "interview_completion": 0.68,
+      "active_search": 0.4,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.241,
+      "profile_completeness": 0.515,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        3
+      ],
+      "ownership_entries": [
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "Qdrant",
+      "Information Retrieval",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 63,
+    "reasoning": "Current NLP Engineer with 7.7 years; at Dream11 as NLP Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 90-day notice, 42% recruiter response rate, active 32 days ago."
+  },
+  {
+    "candidate_id": "CAND_0009024",
+    "score": 0.83211281,
+    "fit_score": 0.87069,
+    "readiness_score": 0.64071,
+    "credibility_score": 0.697096,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.485459,
+      "product_ownership": 0.664,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.344154,
+      "open_to_work": 1.0,
+      "response_rate": 0.46,
+      "response_speed": 0.860708,
+      "notice_period": 0.818731,
+      "interview_completion": 0.6,
+      "active_search": 0.8,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.7974,
+      "github_or_external": 0.327,
+      "profile_completeness": 0.627,
+      "verification": 1.0,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": []
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "FAISS",
+      "OpenSearch",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 64,
+    "reasoning": "Current Search Engineer with 5.2 years; at Google as Search Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 30-day notice, 46% recruiter response rate, active 80 days ago."
+  },
+  {
+    "candidate_id": "CAND_0012957",
+    "score": 0.83186213,
+    "fit_score": 0.884789,
+    "readiness_score": 0.536617,
+    "credibility_score": 0.7315,
+    "fit_components": {
+      "retrieval_depth": 0.783754,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.9232,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.467666,
+      "open_to_work": 0.15,
+      "response_rate": 0.67,
+      "response_speed": 0.671998,
+      "notice_period": 0.246597,
+      "interview_completion": 0.94,
+      "active_search": 0.6,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.69875,
+      "github_or_external": 0.535,
+      "profile_completeness": 0.73,
+      "verification": 1.0,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Qdrant",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 65,
+    "reasoning": "Current Search Engineer with 4.9 years; at Mad Street Den as NLP Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 120-day notice, 67% recruiter response rate, active 57 days ago."
+  },
+  {
+    "candidate_id": "CAND_0051292",
+    "score": 0.82862802,
+    "fit_score": 0.863078,
+    "readiness_score": 0.665275,
+    "credibility_score": 0.68836,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.358199,
+      "open_to_work": 1.0,
+      "response_rate": 0.52,
+      "response_speed": 0.88766,
+      "notice_period": 0.818731,
+      "interview_completion": 0.56,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.617,
+      "profile_completeness": 0.506,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1,
+        2
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "FAISS",
+      "Vector Search",
+      "Elasticsearch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 66,
+    "reasoning": "Current Applied ML Engineer with 5.2 years; at Vedantu as Search Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 52% recruiter response rate, active 77 days ago."
+  },
+  {
+    "candidate_id": "CAND_0096172",
+    "score": 0.8282001,
+    "fit_score": 0.878503,
+    "readiness_score": 0.543502,
+    "credibility_score": 0.74344,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.505385,
+      "product_ownership": 0.6372,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.473944,
+      "open_to_work": 0.15,
+      "response_rate": 0.47,
+      "response_speed": 0.795859,
+      "notice_period": 0.67032,
+      "interview_completion": 0.7,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.65,
+      "profile_completeness": 0.809,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Sentence Transformers",
+      "OpenSearch",
+      "Elasticsearch",
+      "Qdrant",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 67,
+    "reasoning": "Current NLP Engineer with 5.2 years; at Dream11 as Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 45-day notice, 47% recruiter response rate, active 56 days ago."
+  },
+  {
+    "candidate_id": "CAND_0079064",
+    "score": 0.82721244,
+    "fit_score": 0.850987,
+    "readiness_score": 0.743545,
+    "credibility_score": 0.65484,
+    "fit_components": {
+      "retrieval_depth": 0.79578,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.363007,
+      "open_to_work": 1.0,
+      "response_rate": 0.91,
+      "response_speed": 0.977751,
+      "notice_period": 0.246597,
+      "interview_completion": 0.93,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.5725,
+      "github_or_external": 0.268,
+      "profile_completeness": 0.774,
+      "verification": 1.0,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "OpenSearch",
+      "Pinecone",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 68,
+    "reasoning": "Current Senior Data Scientist with 5.2 years; at Razorpay as NLP Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 91% recruiter response rate, active 76 days ago."
+  },
+  {
+    "candidate_id": "CAND_0070202",
+    "score": 0.82470211,
+    "fit_score": 0.877732,
+    "readiness_score": 0.528896,
+    "credibility_score": 0.724107,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.6372,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.594521,
+      "open_to_work": 0.15,
+      "response_rate": 0.6,
+      "response_speed": 0.908615,
+      "notice_period": 0.367879,
+      "interview_completion": 0.79,
+      "active_search": 0.4,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.715,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.724,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "Qdrant",
+      "Learning to Rank",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 69,
+    "reasoning": "Current Machine Learning Engineer with 5.1 years; at Dream11 as Search Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 90-day notice, 60% recruiter response rate, active 39 days ago."
+  },
+  {
+    "candidate_id": "CAND_0081053",
+    "score": 0.82360219,
+    "fit_score": 0.848064,
+    "readiness_score": 0.669972,
+    "credibility_score": 0.821867,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.305237,
+      "open_to_work": 1.0,
+      "response_rate": 0.83,
+      "response_speed": 0.83527,
+      "notice_period": 0.367879,
+      "interview_completion": 0.79,
+      "active_search": 0.6,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.8605,
+      "github_or_external": 0.777,
+      "profile_completeness": 0.583,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Qdrant",
+      "Weaviate",
+      "OpenSearch",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 70,
+    "reasoning": "Current NLP Engineer with 5.4 years; at Salesforce as Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 90-day notice, 83% recruiter response rate, active 89 days ago."
+  },
+  {
+    "candidate_id": "CAND_0040117",
+    "score": 0.82247664,
+    "fit_score": 0.846,
+    "readiness_score": 0.712056,
+    "credibility_score": 0.723787,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.253261,
+      "open_to_work": 1.0,
+      "response_rate": 0.66,
+      "response_speed": 0.94255,
+      "notice_period": 1.0,
+      "interview_completion": 0.72,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.644333,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.828,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "FAISS"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 71,
+    "reasoning": "Current Recommendation Systems Engineer with 6.5 years; at Salesforce as Applied ML Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 15-day notice, 66% recruiter response rate, active 103 days ago."
+  },
+  {
+    "candidate_id": "CAND_0024466",
+    "score": 0.82223609,
+    "fit_score": 0.862126,
+    "readiness_score": 0.603189,
+    "credibility_score": 0.737563,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.423942,
+      "product_ownership": 0.6372,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.610588,
+      "open_to_work": 1.0,
+      "response_rate": 0.47,
+      "response_speed": 0.894342,
+      "notice_period": 0.246597,
+      "interview_completion": 0.56,
+      "active_search": 1.0,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.7684,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.728,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Pinecone",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 72,
+    "reasoning": "Current Search Engineer with 5.2 years; at Mad Street Den as Recommendation Systems Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 120-day notice, 47% recruiter response rate, active 37 days ago."
+  },
+  {
+    "candidate_id": "CAND_0060072",
+    "score": 0.82201008,
+    "fit_score": 0.898517,
+    "readiness_score": 0.381322,
+    "credibility_score": 0.71308,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.461334,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.126607,
+      "open_to_work": 0.15,
+      "response_rate": 0.1,
+      "response_speed": 0.303715,
+      "notice_period": 0.367879,
+      "interview_completion": 0.99,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.7125,
+      "github_or_external": 0.824,
+      "profile_completeness": 0.458,
+      "verification": 1.0,
+      "profile_consistency": 0.68
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Embeddings",
+      "Milvus",
+      "Qdrant",
+      "Pinecone",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.32,
+    "anomalies": [
+      "activity predates signup"
+    ],
+    "rank": 73,
+    "reasoning": "Current Staff Machine Learning Engineer with 5.7 years; at Amazon as Staff Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; I designed an exploration-exploitation policy using Thompson sampling that improved new-user retention by 11% in the first month. Redrob signals: 90-day notice, 10% recruiter response rate, active 155 days ago."
+  },
+  {
+    "candidate_id": "CAND_0092278",
+    "score": 0.8215333,
+    "fit_score": 0.9,
+    "readiness_score": 0.360072,
+    "credibility_score": 0.73448,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.04475,
+      "open_to_work": 0.15,
+      "response_rate": 0.07,
+      "response_speed": 0.29523,
+      "notice_period": 0.367879,
+      "interview_completion": 0.78,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.666,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.654,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Elasticsearch",
+      "Vector Search",
+      "Milvus"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 74,
+    "reasoning": "Current Senior NLP Engineer with 6.8 years; at Saarthi.ai as Senior NLP Engineer, career evidence names dense retrieval, BGE, embedding, FAISS, ranking; Built a RAG-based ranking pipeline serving 50M+ queries per month for an internal recruiter-facing search product. Redrob signals: 90-day notice, 7% recruiter response rate, active 233 days ago."
+  },
+  {
+    "candidate_id": "CAND_0036863",
+    "score": 0.82149171,
+    "fit_score": 0.848678,
+    "readiness_score": 0.682924,
+    "credibility_score": 0.735907,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.372817,
+      "open_to_work": 1.0,
+      "response_rate": 0.46,
+      "response_speed": 0.904084,
+      "notice_period": 0.548812,
+      "interview_completion": 0.93,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.7635,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.725,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "OpenSearch",
+      "FAISS"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 75,
+    "reasoning": "Current Senior Data Scientist with 4.3 years; at Wysa as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 46% recruiter response rate, active 74 days ago."
+  },
+  {
+    "candidate_id": "CAND_0066376",
+    "score": 0.81962292,
+    "fit_score": 0.853705,
+    "readiness_score": 0.667135,
+    "credibility_score": 0.657147,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.9232,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.473944,
+      "open_to_work": 1.0,
+      "response_rate": 0.51,
+      "response_speed": 0.593036,
+      "notice_period": 0.367879,
+      "interview_completion": 0.77,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.75,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.628,
+      "verification": 0.666667,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "FAISS",
+      "Recommendation Systems",
+      "Learning to Rank",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 76,
+    "reasoning": "Current Applied ML Engineer with 5.7 years; at Dream11 as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 90-day notice, 51% recruiter response rate, active 56 days ago."
+  },
+  {
+    "candidate_id": "CAND_0019480",
+    "score": 0.81959082,
+    "fit_score": 0.8368,
+    "readiness_score": 0.754068,
+    "credibility_score": 0.70772,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 0.3
+    },
+    "readiness_components": {
+      "activity_recency": 0.541543,
+      "open_to_work": 1.0,
+      "response_rate": 0.87,
+      "response_speed": 0.855702,
+      "notice_period": 0.367879,
+      "interview_completion": 0.84,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.6765,
+      "github_or_external": 0.698,
+      "profile_completeness": 0.786,
+      "verification": 1.0,
+      "profile_consistency": 0.6
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0,
+        2,
+        3
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Milvus",
+      "OpenSearch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.4,
+    "anomalies": [
+      "4 skill durations exceed career length"
+    ],
+    "rank": 77,
+    "reasoning": "Current NLP Engineer with 2.8 years; at InMobi as Senior Data Scientist, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 87% recruiter response rate, active 46 days ago."
+  },
+  {
+    "candidate_id": "CAND_0091909",
+    "score": 0.81790308,
+    "fit_score": 0.848064,
+    "readiness_score": 0.638487,
+    "credibility_score": 0.789747,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.256661,
+      "open_to_work": 1.0,
+      "response_rate": 0.65,
+      "response_speed": 0.793872,
+      "notice_period": 0.67032,
+      "interview_completion": 0.66,
+      "active_search": 0.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.872,
+      "github_or_external": 0.497,
+      "profile_completeness": 0.715,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Pinecone",
+      "Qdrant",
+      "OpenSearch",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 78,
+    "reasoning": "Current Machine Learning Engineer with 6.9 years; at Rephrase.ai as Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 45-day notice, 65% recruiter response rate, active 102 days ago."
+  },
+  {
+    "candidate_id": "CAND_0089552",
+    "score": 0.81593103,
+    "fit_score": 0.87426,
+    "readiness_score": 0.479269,
+    "credibility_score": 0.734656,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.437505,
+      "open_to_work": 0.15,
+      "response_rate": 0.49,
+      "response_speed": 0.515561,
+      "notice_period": 0.246597,
+      "interview_completion": 0.56,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.7004,
+      "github_or_external": 0.384,
+      "profile_completeness": 0.561,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Sentence Transformers",
+      "Weaviate",
+      "Qdrant",
+      "Vector Search",
+      "Milvus"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 79,
+    "reasoning": "Current Machine Learning Engineer with 6 years; at Netflix as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 120-day notice, 49% recruiter response rate, active 62 days ago."
+  },
+  {
+    "candidate_id": "CAND_0037566",
+    "score": 0.81513775,
+    "fit_score": 0.828,
+    "readiness_score": 0.705398,
+    "credibility_score": 0.88952,
+    "fit_components": {
+      "retrieval_depth": 0.7,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.398519,
+      "open_to_work": 1.0,
+      "response_rate": 0.5,
+      "response_speed": 0.556178,
+      "notice_period": 1.0,
+      "interview_completion": 0.84,
+      "active_search": 0.4,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.824,
+      "github_or_external": 0.734,
+      "profile_completeness": 0.906,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Pinecone",
+      "Elasticsearch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 80,
+    "reasoning": "Current Machine Learning Engineer with 6.9 years; at LinkedIn as Machine Learning Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 15-day notice, 50% recruiter response rate, active 69 days ago."
+  },
+  {
+    "candidate_id": "CAND_0055992",
+    "score": 0.81473169,
+    "fit_score": 0.844,
+    "readiness_score": 0.636315,
+    "credibility_score": 0.798616,
+    "fit_components": {
+      "retrieval_depth": 1.0,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 0.3
+    },
+    "readiness_components": {
+      "activity_recency": 0.293269,
+      "open_to_work": 1.0,
+      "response_rate": 0.72,
+      "response_speed": 0.66034,
+      "notice_period": 0.548812,
+      "interview_completion": 0.91,
+      "active_search": 1.0,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.7094,
+      "github_or_external": 0.653,
+      "profile_completeness": 0.611,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [
+        2,
+        3
+      ],
+      "evaluation_entries": [
+        0,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "FAISS",
+      "OpenSearch",
+      "Milvus",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 81,
+    "reasoning": "Current AI Engineer with 16.9 years; at CRED as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 72% recruiter response rate, active 92 days ago."
+  },
+  {
+    "candidate_id": "CAND_0006557",
+    "score": 0.81037391,
+    "fit_score": 0.845472,
+    "readiness_score": 0.622599,
+    "credibility_score": 0.72298,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.9232,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.348773,
+      "open_to_work": 1.0,
+      "response_rate": 0.63,
+      "response_speed": 0.736509,
+      "notice_period": 0.246597,
+      "interview_completion": 0.55,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.70275,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.527,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Elasticsearch",
+      "OpenSearch",
+      "Vector Search",
+      "Weaviate",
+      "FAISS",
+      "Pinecone",
+      "Qdrant",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 82,
+    "reasoning": "Current NLP Engineer with 7.9 years; at Apple as Recommendation Systems Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 120-day notice, 63% recruiter response rate, active 79 days ago."
+  },
+  {
+    "candidate_id": "CAND_0077285",
+    "score": 0.81014563,
+    "fit_score": 0.8388,
+    "readiness_score": 0.665695,
+    "credibility_score": 0.715787,
+    "fit_components": {
+      "retrieval_depth": 0.97,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 0.64,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.473944,
+      "open_to_work": 1.0,
+      "response_rate": 0.56,
+      "response_speed": 0.875903,
+      "notice_period": 0.548812,
+      "interview_completion": 0.67,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.756,
+      "profile_completeness": 0.712,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Embeddings",
+      "Pinecone",
+      "Milvus",
+      "FAISS",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 83,
+    "reasoning": "Current Recommendation Systems Engineer with 5.5 years; at upGrad as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 60-day notice, 56% recruiter response rate, active 56 days ago."
+  },
+  {
+    "candidate_id": "CAND_0074735",
+    "score": 0.80966141,
+    "fit_score": 0.82962,
+    "readiness_score": 0.654115,
+    "credibility_score": 0.88676,
+    "fit_components": {
+      "retrieval_depth": 0.814,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.714,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.293269,
+      "open_to_work": 1.0,
+      "response_rate": 0.77,
+      "response_speed": 0.916983,
+      "notice_period": 0.367879,
+      "interview_completion": 0.78,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.678,
+      "github_or_external": 0.877,
+      "profile_completeness": 0.929,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Weaviate",
+      "Vector Search",
+      "Elasticsearch",
+      "Information Retrieval",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 84,
+    "reasoning": "Current Applied ML Engineer with 5.5 years; at Rephrase.ai as Applied ML Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 77% recruiter response rate, active 92 days ago."
+  },
+  {
+    "candidate_id": "CAND_0057563",
+    "score": 0.80925541,
+    "fit_score": 0.853705,
+    "readiness_score": 0.541856,
+    "credibility_score": 0.77552,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.9232,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.403868,
+      "open_to_work": 0.15,
+      "response_rate": 0.83,
+      "response_speed": 0.588115,
+      "notice_period": 0.548812,
+      "interview_completion": 0.81,
+      "active_search": 0.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.806,
+      "github_or_external": 0.228,
+      "profile_completeness": 0.853,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Elasticsearch",
+      "OpenSearch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 85,
+    "reasoning": "Current NLP Engineer with 6.8 years; at Yellow.ai as Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 60-day notice, 83% recruiter response rate, active 68 days ago."
+  },
+  {
+    "candidate_id": "CAND_0058688",
+    "score": 0.80649016,
+    "fit_score": 0.822324,
+    "readiness_score": 0.729219,
+    "credibility_score": 0.74772,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.666,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.293269,
+      "open_to_work": 1.0,
+      "response_rate": 0.74,
+      "response_speed": 0.937067,
+      "notice_period": 1.0,
+      "interview_completion": 0.96,
+      "active_search": 1.0,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.667,
+      "github_or_external": 0.391,
+      "profile_completeness": 0.684,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "Milvus",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 86,
+    "reasoning": "Current AI Engineer with 6.7 years; at Apple as Recommendation Systems Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 15-day notice, 74% recruiter response rate, active 92 days ago."
+  },
+  {
+    "candidate_id": "CAND_0010685",
+    "score": 0.80639055,
+    "fit_score": 0.83431,
+    "readiness_score": 0.696672,
+    "credibility_score": 0.633787,
+    "fit_components": {
+      "retrieval_depth": 0.61104,
+      "production_shipping": 0.942,
+      "evaluation_rigor": 0.9,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.249907,
+      "open_to_work": 1.0,
+      "response_rate": 0.83,
+      "response_speed": 0.523353,
+      "notice_period": 0.818731,
+      "interview_completion": 0.89,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.35,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.707,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        2
+      ],
+      "vector_entries": [
+        2
+      ],
+      "ranking_entries": [
+        0,
+        3
+      ],
+      "evaluation_entries": [
+        3
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        3
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Elasticsearch",
+      "Information Retrieval",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 87,
+    "reasoning": "Current NLP Engineer with 6.7 years; at Mad Street Den as Search Engineer, career evidence names ranking, A/B test. Redrob signals: 30-day notice, 83% recruiter response rate, active 104 days ago."
+  },
+  {
+    "candidate_id": "CAND_0075249",
+    "score": 0.80517503,
+    "fit_score": 0.827965,
+    "readiness_score": 0.695883,
+    "credibility_score": 0.715579,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.6372,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.344154,
+      "open_to_work": 1.0,
+      "response_rate": 0.82,
+      "response_speed": 0.820096,
+      "notice_period": 0.67032,
+      "interview_completion": 0.63,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.6798,
+      "github_or_external": 0.368,
+      "profile_completeness": 0.701,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        1
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Milvus",
+      "Pinecone",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 88,
+    "reasoning": "Current Applied ML Engineer with 6.2 years; at Zomato as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 45-day notice, 82% recruiter response rate, active 80 days ago."
+  },
+  {
+    "candidate_id": "CAND_0079284",
+    "score": 0.80427331,
+    "fit_score": 0.833664,
+    "readiness_score": 0.65256,
+    "credibility_score": 0.71672,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.952,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.353455,
+      "open_to_work": 0.15,
+      "response_rate": 0.79,
+      "response_speed": 0.610588,
+      "notice_period": 0.818731,
+      "interview_completion": 0.94,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.708,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.855,
+      "verification": 1.0,
+      "profile_consistency": 0.8
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Qdrant",
+      "Elasticsearch",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.2,
+    "anomalies": [
+      "2 skill durations exceed career length"
+    ],
+    "rank": 89,
+    "reasoning": "Current Machine Learning Engineer with 4.9 years; at Swiggy as Machine Learning Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 30-day notice, 79% recruiter response rate, active 78 days ago."
+  },
+  {
+    "candidate_id": "CAND_0013613",
+    "score": 0.80407206,
+    "fit_score": 0.841897,
+    "readiness_score": 0.568648,
+    "credibility_score": 0.795847,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.952,
+      "experience_fit": 0.82
+    },
+    "readiness_components": {
+      "activity_recency": 0.274355,
+      "open_to_work": 1.0,
+      "response_rate": 0.73,
+      "response_speed": 0.539291,
+      "notice_period": 0.548812,
+      "interview_completion": 0.63,
+      "active_search": 1.0,
+      "location_logistics": 0.1
+    },
+    "credibility_components": {
+      "assessments": 0.73375,
+      "github_or_external": 0.667,
+      "profile_completeness": 0.748,
+      "verification": 0.666667,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        2
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Weaviate"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 90,
+    "reasoning": "Current Machine Learning Engineer with 4.7 years; at Salesforce as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 60-day notice, 73% recruiter response rate, active 97 days ago."
+  },
+  {
+    "candidate_id": "CAND_0009691",
+    "score": 0.80150616,
+    "fit_score": 0.822144,
+    "readiness_score": 0.653921,
+    "credibility_score": 0.846768,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.664,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.563643,
+      "open_to_work": 1.0,
+      "response_rate": 0.64,
+      "response_speed": 0.548354,
+      "notice_period": 0.246597,
+      "interview_completion": 0.57,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.6692,
+      "github_or_external": 0.678,
+      "profile_completeness": 0.941,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1,
+        2
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        0,
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": []
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Pinecone",
+      "Qdrant",
+      "FAISS",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 91,
+    "reasoning": "Current Applied ML Engineer with 6.2 years; at LinkedIn as Applied ML Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 120-day notice, 64% recruiter response rate, active 43 days ago."
+  },
+  {
+    "candidate_id": "CAND_0047721",
+    "score": 0.80120503,
+    "fit_score": 0.845472,
+    "readiness_score": 0.495803,
+    "credibility_score": 0.869272,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.9232,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.32628,
+      "open_to_work": 0.15,
+      "response_rate": 0.49,
+      "response_speed": 0.608049,
+      "notice_period": 0.367879,
+      "interview_completion": 0.74,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.7738,
+      "github_or_external": 0.901,
+      "profile_completeness": 0.646,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0
+      ],
+      "ownership_entries": [
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Milvus",
+      "FAISS",
+      "Qdrant",
+      "Learning to Rank",
+      "Information Retrieval"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 92,
+    "reasoning": "Current Senior Data Scientist with 7 years; at Microsoft as Senior Data Scientist, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 90-day notice, 49% recruiter response rate, active 84 days ago."
+  },
+  {
+    "candidate_id": "CAND_0060054",
+    "score": 0.8004048,
+    "fit_score": 0.830557,
+    "readiness_score": 0.612893,
+    "credibility_score": 0.79344,
+    "fit_components": {
+      "retrieval_depth": 0.835904,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.666,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.253261,
+      "open_to_work": 0.15,
+      "response_rate": 0.86,
+      "response_speed": 0.575509,
+      "notice_period": 1.0,
+      "interview_completion": 0.78,
+      "active_search": 0.6,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.899,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.673,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        1,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1,
+        2
+      ],
+      "ownership_entries": [
+        0,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Weaviate",
+      "FAISS",
+      "Elasticsearch",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 93,
+    "reasoning": "Current AI Engineer with 6.4 years; at Zomato as Recommendation Systems Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 15-day notice, 86% recruiter response rate, active 103 days ago."
+  },
+  {
+    "candidate_id": "CAND_0015578",
+    "score": 0.79830142,
+    "fit_score": 0.828,
+    "readiness_score": 0.649565,
+    "credibility_score": 0.69796,
+    "fit_components": {
+      "retrieval_depth": 0.7,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.309334,
+      "open_to_work": 1.0,
+      "response_rate": 0.65,
+      "response_speed": 0.529935,
+      "notice_period": 0.367879,
+      "interview_completion": 0.71,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.799,
+      "github_or_external": 0.277,
+      "profile_completeness": 0.88,
+      "verification": 1.0,
+      "profile_consistency": 0.7
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [],
+      "evaluation_entries": [
+        0,
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Sentence Transformers",
+      "Pinecone",
+      "FAISS"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.3,
+    "anomalies": [
+      "3 skill durations exceed career length"
+    ],
+    "rank": 94,
+    "reasoning": "Current AI Engineer with 5.4 years; at Zoho as AI Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 90-day notice, 65% recruiter response rate, active 88 days ago."
+  },
+  {
+    "candidate_id": "CAND_0065878",
+    "score": 0.79292751,
+    "fit_score": 0.81578,
+    "readiness_score": 0.658151,
+    "credibility_score": 0.76856,
+    "fit_components": {
+      "retrieval_depth": 0.785134,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 0.6372,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.274355,
+      "open_to_work": 1.0,
+      "response_rate": 0.48,
+      "response_speed": 0.731006,
+      "notice_period": 1.0,
+      "interview_completion": 0.61,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.638667,
+      "github_or_external": 0.35,
+      "profile_completeness": 0.908,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        2,
+        3
+      ]
+    },
+    "named_skill_evidence": [
+      "Vector Search",
+      "Recommendation Systems"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 95,
+    "reasoning": "Current Senior Data Scientist with 7.8 years; at Uber as NLP Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; The launch improved 7-day retention by 6% and time spent per session by 14%. Redrob signals: 15-day notice, 48% recruiter response rate, active 97 days ago."
+  },
+  {
+    "candidate_id": "CAND_0033861",
+    "score": 0.79095065,
+    "fit_score": 0.852384,
+    "readiness_score": 0.412921,
+    "credibility_score": 0.76632,
+    "fit_components": {
+      "retrieval_depth": 0.8016,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.172045,
+      "open_to_work": 0.15,
+      "response_rate": 0.16,
+      "response_speed": 0.226125,
+      "notice_period": 0.818731,
+      "interview_completion": 0.83,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.790667,
+      "github_or_external": 0.326,
+      "profile_completeness": 0.696,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        2
+      ],
+      "evaluation_entries": [
+        1,
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        0,
+        1,
+        2
+      ],
+      "ownership_entries": [
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Weaviate",
+      "Elasticsearch",
+      "Pinecone",
+      "Qdrant",
+      "Vector Search",
+      "Milvus",
+      "Learning to Rank"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 96,
+    "reasoning": "Current Senior NLP Engineer with 8 years; at Paytm as Senior AI Engineer, career evidence names sentence-transformer, embedding, recommendation system, ranking, A/B test; I designed an exploration-exploitation policy using Thompson sampling that improved new-user retention by 11% in the first month. Redrob signals: 30-day notice, 16% recruiter response rate, active 132 days ago."
+  },
+  {
+    "candidate_id": "CAND_0091534",
+    "score": 0.79039402,
+    "fit_score": 0.807078,
+    "readiness_score": 0.679644,
+    "credibility_score": 0.80472,
+    "fit_components": {
+      "retrieval_depth": 0.84616,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 1.0,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.0,
+      "product_ownership": 1.0,
+      "experience_fit": 0.3
+    },
+    "readiness_components": {
+      "activity_recency": 0.486752,
+      "open_to_work": 0.15,
+      "response_rate": 0.84,
+      "response_speed": 0.633391,
+      "notice_period": 0.818731,
+      "interview_completion": 0.81,
+      "active_search": 1.0,
+      "location_logistics": 1.0
+    },
+    "credibility_components": {
+      "assessments": 0.753,
+      "github_or_external": 0.66,
+      "profile_completeness": 0.575,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        1,
+        2
+      ],
+      "vector_entries": [
+        1,
+        2
+      ],
+      "ranking_entries": [
+        0
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Sentence Transformers",
+      "Qdrant"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 97,
+    "reasoning": "Current AI Engineer with 16.6 years; at Glance as NLP Engineer, career evidence names embedding, Pinecone, evaluation framework; Deployment cut average ticket resolution time by 31% for the supported categories. Redrob signals: 30-day notice, 84% recruiter response rate, active 54 days ago."
+  },
+  {
+    "candidate_id": "CAND_0011687",
+    "score": 0.78587484,
+    "fit_score": 0.778416,
+    "readiness_score": 0.810615,
+    "credibility_score": 0.84388,
+    "fit_components": {
+      "retrieval_depth": 0.60044,
+      "production_shipping": 1.0,
+      "evaluation_rigor": 0.74,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.502822,
+      "product_ownership": 0.5892,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.520309,
+      "open_to_work": 1.0,
+      "response_rate": 0.89,
+      "response_speed": 0.939413,
+      "notice_period": 1.0,
+      "interview_completion": 0.77,
+      "active_search": 1.0,
+      "location_logistics": 0.58
+    },
+    "credibility_components": {
+      "assessments": 0.781,
+      "github_or_external": 0.763,
+      "profile_completeness": 0.649,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0
+      ],
+      "vector_entries": [
+        0
+      ],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        0
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "Semantic Search",
+      "OpenSearch",
+      "FAISS",
+      "Weaviate",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 98,
+    "reasoning": "Current Senior NLP Engineer with 7.8 years; at Niramai as Senior NLP Engineer, career evidence names embedding, BGE, Pinecone, ranking, learning-to-rank. Redrob signals: 15-day notice, 89% recruiter response rate, active 49 days ago."
+  },
+  {
+    "candidate_id": "CAND_0042100",
+    "score": 0.78173133,
+    "fit_score": 0.803029,
+    "readiness_score": 0.632071,
+    "credibility_score": 0.82156,
+    "fit_components": {
+      "retrieval_depth": 0.516375,
+      "production_shipping": 0.942,
+      "evaluation_rigor": 0.9,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.494393,
+      "product_ownership": 0.952,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.274355,
+      "open_to_work": 1.0,
+      "response_rate": 0.87,
+      "response_speed": 0.873716,
+      "notice_period": 0.367879,
+      "interview_completion": 0.67,
+      "active_search": 1.0,
+      "location_logistics": 0.38
+    },
+    "credibility_components": {
+      "assessments": 0.751,
+      "github_or_external": 0.433,
+      "profile_completeness": 0.967,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [],
+      "vector_entries": [],
+      "ranking_entries": [
+        0,
+        1
+      ],
+      "evaluation_entries": [
+        1
+      ],
+      "python_entries": [],
+      "production_entries": [
+        1
+      ],
+      "ownership_entries": [
+        0,
+        1
+      ]
+    },
+    "named_skill_evidence": [
+      "Semantic Search",
+      "Elasticsearch",
+      "Pinecone",
+      "Learning to Rank",
+      "Recommendation Systems",
+      "PyTorch"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 99,
+    "reasoning": "Current Machine Learning Engineer with 7.3 years; at Netflix as Senior Data Scientist, career evidence names ranking, A/B test. Redrob signals: 90-day notice, 87% recruiter response rate, active 97 days ago."
+  },
+  {
+    "candidate_id": "CAND_0070398",
+    "score": 0.78124274,
+    "fit_score": 0.80857,
+    "readiness_score": 0.614882,
+    "credibility_score": 0.76562,
+    "fit_components": {
+      "retrieval_depth": 0.61104,
+      "production_shipping": 0.942,
+      "evaluation_rigor": 0.9,
+      "role_recent_coding": 1.0,
+      "python_engineering": 0.58,
+      "product_ownership": 0.666,
+      "experience_fit": 1.0
+    },
+    "readiness_components": {
+      "activity_recency": 0.367879,
+      "open_to_work": 1.0,
+      "response_rate": 0.6,
+      "response_speed": 0.569783,
+      "notice_period": 0.246597,
+      "interview_completion": 0.64,
+      "active_search": 1.0,
+      "location_logistics": 0.85
+    },
+    "credibility_components": {
+      "assessments": 0.66225,
+      "github_or_external": 0.631,
+      "profile_completeness": 0.503,
+      "verification": 1.0,
+      "profile_consistency": 1.0
+    },
+    "production_retrieval": true,
+    "career_evidence": {
+      "embedding_entries": [
+        0,
+        1
+      ],
+      "vector_entries": [
+        0,
+        1
+      ],
+      "ranking_entries": [
+        2
+      ],
+      "evaluation_entries": [
+        2
+      ],
+      "python_entries": [],
+      "production_entries": [
+        2
+      ],
+      "ownership_entries": [
+        0,
+        1,
+        2
+      ]
+    },
+    "named_skill_evidence": [
+      "Embeddings",
+      "FAISS",
+      "Information Retrieval",
+      "Learning to Rank",
+      "Recommendation Systems",
+      "PyTorch",
+      "Python"
+    ],
+    "penalties": [],
+    "anomaly_risk": 0.0,
+    "anomalies": [],
+    "rank": 100,
+    "reasoning": "Current Machine Learning Engineer with 7.2 years; at Mad Street Den as Machine Learning Engineer, career evidence names ranking, A/B test. Redrob signals: 120-day notice, 60% recruiter response rate, active 75 days ago."
+  }
+]

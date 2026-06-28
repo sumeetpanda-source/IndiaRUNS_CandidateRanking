@@ -1,0 +1,51 @@
+{
+  "role": "Senior AI Engineer - Founding Team",
+  "as_of_date": "2026-06-28",
+  "target_experience_years": [5, 9],
+  "preferred_locations": [
+    "Pune",
+    "Noida",
+    "Hyderabad",
+    "Mumbai",
+    "Delhi",
+    "Gurgaon",
+    "Bengaluru",
+    "Bangalore"
+  ],
+  "core_requirements": [
+    "production embeddings retrieval",
+    "vector database or hybrid search",
+    "Python production coding",
+    "ranking evaluation frameworks",
+    "recent hands-on engineering"
+  ],
+  "preferred_evidence": [
+    "learning to rank",
+    "LLM fine-tuning",
+    "HR-tech or marketplace",
+    "distributed systems",
+    "open-source AI/ML"
+  ],
+  "negative_evidence": [
+    "pure research without deployment",
+    "recent LangChain-only AI exposure",
+    "consulting-only career",
+    "computer-vision/speech/robotics primary expertise without NLP/IR",
+    "senior role without recent production coding",
+    "impossible or internally inconsistent profile"
+  ],
+  "score_weights": {
+    "retrieval_depth": 0.24,
+    "production_shipping": 0.19,
+    "evaluation_rigor": 0.15,
+    "role_and_recent_coding": 0.15,
+    "python_engineering": 0.10,
+    "product_ownership": 0.09,
+    "experience_fit": 0.08
+  },
+  "shortlist_blend": {
+    "fit": 0.82,
+    "readiness": 0.13,
+    "credibility": 0.05
+  }
+}

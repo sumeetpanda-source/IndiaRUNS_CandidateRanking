@@ -1,0 +1,20 @@
+Job Title: Senior Machine Learning Engineer
+
+We need a Senior Machine Learning Engineer to build and operate production NLP
+systems. The engineer will partner with product teams, design evaluation
+frameworks, deploy reliable APIs, and monitor model quality.
+
+Required:
+- 5+ years of software or machine learning experience
+- Python and machine learning
+- Natural language processing
+- AWS
+- Docker
+- REST API development
+
+Preferred:
+- PyTorch is preferred
+- Kubernetes and LLM experience are nice to have
+- Strong communication and mentoring
+
+A bachelor's degree in a relevant discipline is preferred.

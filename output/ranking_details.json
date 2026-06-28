@@ -1,0 +1,597 @@
+[
+  {
+    "candidate_id": "C001",
+    "candidate_name": "Aarav Mehta",
+    "score": 82.44,
+    "fit_score": 81.4,
+    "readiness_score": 94.37,
+    "confidence": 0.95,
+    "recommendation": "Strong match",
+    "matched_required_skills": [
+      "aws",
+      "docker",
+      "machine_learning",
+      "nlp",
+      "python"
+    ],
+    "matched_preferred_skills": [
+      "kubernetes",
+      "llm",
+      "pytorch"
+    ],
+    "missing_required_skills": [],
+    "matched_capabilities": [
+      "cross_functional",
+      "model_evaluation",
+      "model_monitoring",
+      "production_delivery",
+      "technical_leadership"
+    ],
+    "missing_capabilities": [
+      "api_delivery"
+    ],
+    "strengths": [
+      "Direct evidence for 5 required skill(s)",
+      "Transferable evidence: rest_api via fastapi",
+      "Demonstrated capabilities: cross_functional, model_evaluation, model_monitoring, production_delivery",
+      "Role family and level align",
+      "7 years meets 5-year minimum"
+    ],
+    "concerns": [],
+    "activity_reasons": [
+      "Last active 2 day(s) ago",
+      "Response rate 82%",
+      "Profile completeness 96%",
+      "Open to work"
+    ],
+    "evidence_snippets": [
+      "Senior Machine Learning Engineer Builds production language systems and leads model evaluation with product teams Python",
+      "LLM 7 years delivering and monitoring ML APIs"
+    ],
+    "explanation": "Strong match. Fit 81/100; skills 87, capabilities 86, role 100, experience 92. Readiness contributed.",
+    "component_scores": {
+      "skills": 86.65,
+      "capability_alignment": 85.83,
+      "semantic_relevance": 55.6,
+      "title_alignment": 100.0,
+      "experience": 91.6,
+      "career_evidence": 56.0,
+      "domain_alignment": 72.0,
+      "education": 100.0,
+      "evidence_density": 95.0
+    },
+    "transferable_skill_matches": [
+      "rest_api via fastapi"
+    ],
+    "evidence_terms": [
+      "evaluation",
+      "product",
+      "production",
+      "senior",
+      "teams",
+      "apis"
+    ],
+    "audit": {
+      "candidate_years": 7.0,
+      "job_min_years": 5.0,
+      "required_skill_count": 6,
+      "preferred_skill_count": 5,
+      "job_capabilities": [
+        "api_delivery",
+        "cross_functional",
+        "model_evaluation",
+        "model_monitoring",
+        "production_delivery",
+        "technical_leadership"
+      ],
+      "job_domains": [],
+      "job_work_mode": null,
+      "requirement_penalty": 0.0,
+      "constraint_penalty": 0.0,
+      "activity_weight": 0.08,
+      "as_of_date": "2026-06-28",
+      "sensitive_attributes_used": false,
+      "activity_signals_available": true,
+      "last_active_days": 2.0,
+      "response_rate": 0.82,
+      "profile_completeness": 0.96,
+      "open_to_work": true,
+      "availability": null
+    },
+    "rank": 1
+  },
+  {
+    "candidate_id": "C004",
+    "candidate_name": "Maya Iyer",
+    "score": 64.82,
+    "fit_score": 62.93,
+    "readiness_score": 86.55,
+    "confidence": 0.95,
+    "recommendation": "Review",
+    "matched_required_skills": [
+      "docker",
+      "nlp",
+      "python"
+    ],
+    "matched_preferred_skills": [
+      "llm",
+      "pytorch via tensorflow"
+    ],
+    "missing_required_skills": [],
+    "matched_capabilities": [
+      "model_monitoring"
+    ],
+    "missing_capabilities": [
+      "api_delivery",
+      "cross_functional",
+      "model_evaluation",
+      "production_delivery",
+      "technical_leadership"
+    ],
+    "strengths": [
+      "Direct evidence for 3 required skill(s)",
+      "Transferable evidence: aws via azure, machine_learning via deep_learning, rest_api via flask",
+      "Demonstrated capabilities: model_monitoring",
+      "Role family and level align",
+      "5 years meets 5-year minimum"
+    ],
+    "concerns": [],
+    "activity_reasons": [
+      "Last active 12 day(s) ago",
+      "Response rate 70%",
+      "Profile completeness 90%",
+      "Open to work"
+    ],
+    "evidence_snippets": [
+      "LLM 5 years deploying deep learning services and evaluating language models Bachelor of Engineering Semantic search API and model monitoring  SaaS",
+      "AI Engineer Ships neural language products on Azure with containerized model services Python"
+    ],
+    "explanation": "Review. Fit 63/100; skills 71, capabilities 29, role 90, experience 90. Readiness contributed.",
+    "component_scores": {
+      "skills": 70.75,
+      "capability_alignment": 29.17,
+      "semantic_relevance": 40.01,
+      "title_alignment": 90.3,
+      "experience": 90.0,
+      "career_evidence": 56.0,
+      "domain_alignment": 72.0,
+      "education": 100.0,
+      "evidence_density": 55.0
+    },
+    "transferable_skill_matches": [
+      "aws via azure",
+      "machine_learning via deep_learning",
+      "rest_api via flask"
+    ],
+    "evidence_terms": [
+      "bachelor",
+      "language",
+      "model",
+      "llm",
+      "nlp",
+      "api"
+    ],
+    "audit": {
+      "candidate_years": 5.0,
+      "job_min_years": 5.0,
+      "required_skill_count": 6,
+      "preferred_skill_count": 5,
+      "job_capabilities": [
+        "api_delivery",
+        "cross_functional",
+        "model_evaluation",
+        "model_monitoring",
+        "production_delivery",
+        "technical_leadership"
+      ],
+      "job_domains": [],
+      "job_work_mode": null,
+      "requirement_penalty": 0.0,
+      "constraint_penalty": 0.0,
+      "activity_weight": 0.08,
+      "as_of_date": "2026-06-28",
+      "sensitive_attributes_used": false,
+      "activity_signals_available": true,
+      "last_active_days": 12.0,
+      "response_rate": 0.7,
+      "profile_completeness": 0.9,
+      "open_to_work": true,
+      "availability": null
+    },
+    "rank": 2
+  },
+  {
+    "candidate_id": "C005",
+    "candidate_name": "Rohan Das",
+    "score": 55.37,
+    "fit_score": 51.84,
+    "readiness_score": 96.0,
+    "confidence": 0.95,
+    "recommendation": "Possible match",
+    "matched_required_skills": [
+      "aws",
+      "docker",
+      "machine_learning",
+      "nlp",
+      "python",
+      "rest_api"
+    ],
+    "matched_preferred_skills": [
+      "kubernetes",
+      "llm",
+      "pytorch"
+    ],
+    "missing_required_skills": [],
+    "matched_capabilities": [
+      "api_delivery"
+    ],
+    "missing_capabilities": [
+      "cross_functional",
+      "model_evaluation",
+      "model_monitoring",
+      "production_delivery",
+      "technical_leadership"
+    ],
+    "strengths": [
+      "Direct evidence for 6 required skill(s)",
+      "Demonstrated capabilities: api_delivery"
+    ],
+    "concerns": [
+      "2 years below 5-year minimum"
+    ],
+    "activity_reasons": [
+      "Last active 1 day(s) ago",
+      "Response rate 95%",
+      "Profile completeness 80%",
+      "Open to work"
+    ],
+    "evidence_snippets": [
+      "LLM 2 years maintaining CRUD applications Diploma in Software Engineering Tutorial chatbot  Education",
+      "Software Developer Python developer interested in artificial intelligence Python"
+    ],
+    "explanation": "Possible match. Fit 52/100; skills 93, capabilities 29, role 0, experience 25. Readiness contributed.",
+    "component_scores": {
+      "skills": 92.8,
+      "capability_alignment": 29.17,
+      "semantic_relevance": 45.93,
+      "title_alignment": 0.0,
+      "experience": 25.3,
+      "career_evidence": 56.0,
+      "domain_alignment": 72.0,
+      "education": 55.0,
+      "evidence_density": 65.0
+    },
+    "transferable_skill_matches": [],
+    "evidence_terms": [
+      "software",
+      "pytorch",
+      "kubernetes",
+      "llm",
+      "machine",
+      "nlp"
+    ],
+    "audit": {
+      "candidate_years": 2.0,
+      "job_min_years": 5.0,
+      "required_skill_count": 6,
+      "preferred_skill_count": 5,
+      "job_capabilities": [
+        "api_delivery",
+        "cross_functional",
+        "model_evaluation",
+        "model_monitoring",
+        "production_delivery",
+        "technical_leadership"
+      ],
+      "job_domains": [],
+      "job_work_mode": null,
+      "requirement_penalty": 0.0,
+      "constraint_penalty": 0.0,
+      "activity_weight": 0.08,
+      "as_of_date": "2026-06-28",
+      "sensitive_attributes_used": false,
+      "activity_signals_available": true,
+      "last_active_days": 1.0,
+      "response_rate": 0.95,
+      "profile_completeness": 0.8,
+      "open_to_work": true,
+      "availability": null
+    },
+    "rank": 3
+  },
+  {
+    "candidate_id": "C006",
+    "candidate_name": "Sara Khan",
+    "score": 39.34,
+    "fit_score": 38.22,
+    "readiness_score": 52.19,
+    "confidence": 0.9,
+    "recommendation": "Low match",
+    "matched_required_skills": [
+      "aws",
+      "docker",
+      "python",
+      "rest_api"
+    ],
+    "matched_preferred_skills": [],
+    "missing_required_skills": [
+      "machine_learning",
+      "nlp"
+    ],
+    "matched_capabilities": [
+      "api_delivery"
+    ],
+    "missing_capabilities": [
+      "cross_functional",
+      "model_evaluation",
+      "model_monitoring",
+      "production_delivery",
+      "technical_leadership"
+    ],
+    "strengths": [
+      "Direct evidence for 4 required skill(s)",
+      "Demonstrated capabilities: api_delivery",
+      "6 years meets 5-year minimum"
+    ],
+    "concerns": [
+      "No evidence for required skill: machine_learning",
+      "No evidence for required skill: nlp"
+    ],
+    "activity_reasons": [
+      "Last active 30 day(s) ago",
+      "Response rate 60%",
+      "Profile completeness 85%",
+      "Not marked open to work"
+    ],
+    "evidence_snippets": [
+      "Backend Engineer Designs reliable APIs and data services Python",
+      "REST API 6 years shipping backend services and coaching junior developers BS Computer Science High-volume payments API  Fintech"
+    ],
+    "explanation": "Low match. Fit 38/100; skills 55, capabilities 29, role 35, experience 91. Readiness contributed.",
+    "component_scores": {
+      "skills": 54.67,
+      "capability_alignment": 29.17,
+      "semantic_relevance": 33.09,
+      "title_alignment": 35.36,
+      "experience": 90.8,
+      "career_evidence": 56.0,
+      "domain_alignment": 72.0,
+      "education": 100.0,
+      "evidence_density": 45.0
+    },
+    "transferable_skill_matches": [],
+    "evidence_terms": [
+      "reliable",
+      "apis",
+      "rest",
+      "api",
+      "aws",
+      "engineer"
+    ],
+    "audit": {
+      "candidate_years": 6.0,
+      "job_min_years": 5.0,
+      "required_skill_count": 6,
+      "preferred_skill_count": 5,
+      "job_capabilities": [
+        "api_delivery",
+        "cross_functional",
+        "model_evaluation",
+        "model_monitoring",
+        "production_delivery",
+        "technical_leadership"
+      ],
+      "job_domains": [],
+      "job_work_mode": null,
+      "requirement_penalty": 0.24,
+      "constraint_penalty": 0.0,
+      "activity_weight": 0.08,
+      "as_of_date": "2026-06-28",
+      "sensitive_attributes_used": false,
+      "activity_signals_available": true,
+      "last_active_days": 30.0,
+      "response_rate": 0.6,
+      "profile_completeness": 0.85,
+      "open_to_work": false,
+      "availability": null
+    },
+    "rank": 4
+  },
+  {
+    "candidate_id": "C003",
+    "candidate_name": "Imran Shah",
+    "score": 31.55,
+    "fit_score": 29.21,
+    "readiness_score": 58.46,
+    "confidence": 0.88,
+    "recommendation": "Low match",
+    "matched_required_skills": [
+      "aws",
+      "docker",
+      "rest_api"
+    ],
+    "matched_preferred_skills": [
+      "kubernetes"
+    ],
+    "missing_required_skills": [
+      "machine_learning",
+      "nlp",
+      "python"
+    ],
+    "matched_capabilities": [
+      "api_delivery"
+    ],
+    "missing_capabilities": [
+      "cross_functional",
+      "model_evaluation",
+      "model_monitoring",
+      "production_delivery",
+      "technical_leadership"
+    ],
+    "strengths": [
+      "Direct evidence for 3 required skill(s)",
+      "Demonstrated capabilities: api_delivery",
+      "8 years meets 5-year minimum"
+    ],
+    "concerns": [
+      "No evidence for required skill: machine_learning",
+      "No evidence for required skill: nlp",
+      "No evidence for required skill: python"
+    ],
+    "activity_reasons": [
+      "Last active 4 day(s) ago",
+      "Response rate 50%",
+      "Profile completeness 75%",
+      "Not marked open to work"
+    ],
+    "evidence_snippets": [
+      "REST API 8 years building cloud infrastructure and service platforms BS Information Technology Multi-region Kubernetes migration  SaaS",
+      "Cloud Platform Engineer Operates scalable services and container platforms Go"
+    ],
+    "explanation": "Low match. Fit 29/100; skills 45, capabilities 29, role 29, experience 92. Readiness contributed.",
+    "component_scores": {
+      "skills": 44.6,
+      "capability_alignment": 29.17,
+      "semantic_relevance": 27.9,
+      "title_alignment": 28.87,
+      "experience": 92.4,
+      "career_evidence": 56.0,
+      "domain_alignment": 72.0,
+      "education": 100.0,
+      "evidence_density": 35.0
+    },
+    "transferable_skill_matches": [],
+    "evidence_terms": [
+      "kubernetes",
+      "rest",
+      "api",
+      "aws",
+      "engineer",
+      "docker"
+    ],
+    "audit": {
+      "candidate_years": 8.0,
+      "job_min_years": 5.0,
+      "required_skill_count": 6,
+      "preferred_skill_count": 5,
+      "job_capabilities": [
+        "api_delivery",
+        "cross_functional",
+        "model_evaluation",
+        "model_monitoring",
+        "production_delivery",
+        "technical_leadership"
+      ],
+      "job_domains": [],
+      "job_work_mode": null,
+      "requirement_penalty": 0.36,
+      "constraint_penalty": 0.0,
+      "activity_weight": 0.08,
+      "as_of_date": "2026-06-28",
+      "sensitive_attributes_used": false,
+      "activity_signals_available": true,
+      "last_active_days": 4.0,
+      "response_rate": 0.5,
+      "profile_completeness": 0.75,
+      "open_to_work": false,
+      "availability": null
+    },
+    "rank": 5
+  },
+  {
+    "candidate_id": "C002",
+    "candidate_name": "Neha Rao",
+    "score": 24.15,
+    "fit_score": 21.24,
+    "readiness_score": 57.69,
+    "confidence": 0.85,
+    "recommendation": "Low match",
+    "matched_required_skills": [
+      "machine_learning",
+      "python"
+    ],
+    "matched_preferred_skills": [],
+    "missing_required_skills": [
+      "aws",
+      "docker",
+      "nlp",
+      "rest_api"
+    ],
+    "matched_capabilities": [],
+    "missing_capabilities": [
+      "api_delivery",
+      "cross_functional",
+      "model_evaluation",
+      "model_monitoring",
+      "production_delivery",
+      "technical_leadership"
+    ],
+    "strengths": [
+      "Direct evidence for 2 required skill(s)",
+      "6 years meets 5-year minimum"
+    ],
+    "concerns": [
+      "No evidence for required skill: aws",
+      "No evidence for required skill: docker",
+      "No evidence for required skill: nlp",
+      "No evidence for required skill: rest_api"
+    ],
+    "activity_reasons": [
+      "Last active 90 day(s) ago",
+      "Response rate 40%",
+      "Profile completeness 70%",
+      "Open to work"
+    ],
+    "evidence_snippets": [
+      "Data Scientist Develops forecasting dashboards and customer analytics Python",
+      "statistics 6 years in experimentation, reporting, and predictive analytics BS Statistics Churn prediction and executive dashboards  Retail"
+    ],
+    "explanation": "Low match. Fit 21/100; skills 27, capabilities 15, role 0, experience 91. Readiness contributed.",
+    "component_scores": {
+      "skills": 27.33,
+      "capability_alignment": 15.0,
+      "semantic_relevance": 27.89,
+      "title_alignment": 0.0,
+      "experience": 90.8,
+      "career_evidence": 56.0,
+      "domain_alignment": 72.0,
+      "education": 100.0,
+      "evidence_density": 20.0
+    },
+    "transferable_skill_matches": [],
+    "evidence_terms": [
+      "machine",
+      "learning",
+      "python",
+      "years"
+    ],
+    "audit": {
+      "candidate_years": 6.0,
+      "job_min_years": 5.0,
+      "required_skill_count": 6,
+      "preferred_skill_count": 5,
+      "job_capabilities": [
+        "api_delivery",
+        "cross_functional",
+        "model_evaluation",
+        "model_monitoring",
+        "production_delivery",
+        "technical_leadership"
+      ],
+      "job_domains": [],
+      "job_work_mode": null,
+      "requirement_penalty": 0.38,
+      "constraint_penalty": 0.0,
+      "activity_weight": 0.08,
+      "as_of_date": "2026-06-28",
+      "sensitive_attributes_used": false,
+      "activity_signals_available": true,
+      "last_active_days": 90.0,
+      "response_rate": 0.4,
+      "profile_completeness": 0.7,
+      "open_to_work": true,
+      "availability": null
+    },
+    "rank": 6
+  }
+]
